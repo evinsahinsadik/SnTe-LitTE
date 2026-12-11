@@ -1,0 +1,102 @@
+{
+ "SnTe800": {
+  "pairs": 6615,
+  "papers": 71,
+  "direct": 0.657,
+  "physics": 0.674,
+  "eta_only": 0.683,
+  "rule": 0.712,
+  "direct_minus_rule_ci": [
+   -0.085,
+   -0.021
+  ],
+  "physics_minus_rule_ci": [
+   -0.064,
+   -0.013
+  ],
+  "eta_only_minus_rule_ci": [
+   -0.058,
+   -0.004
+  ]
+ },
+ "GeTe": {
+  "pairs": 5894,
+  "papers": 85,
+  "direct": 0.698,
+  "physics": 0.725,
+  "eta_only": 0.699,
+  "rule": 0.665,
+  "direct_minus_rule_ci": [
+   -0.043,
+   0.094
+  ],
+  "physics_minus_rule_ci": [
+   -0.012,
+   0.121
+  ],
+  "eta_only_minus_rule_ci": [
+   -0.029,
+   0.086
+  ]
+ },
+ "PbTe": {
+  "pairs": 6148,
+  "papers": 104,
+  "direct": 0.567,
+  "physics": 0.559,
+  "eta_only": 0.57,
+  "rule": 0.618,
+  "direct_minus_rule_ci": [
+   -0.125,
+   0.021
+  ],
+  "physics_minus_rule_ci": [
+   -0.13,
+   0.007
+  ],
+  "eta_only_minus_rule_ci": [
+   -0.092,
+   0.0
+  ]
+ },
+ "Bi2Te3": {
+  "pairs": 3614,
+  "papers": 144,
+  "direct": 0.518,
+  "physics": 0.568,
+  "eta_only": 0.548,
+  "rule": 0.524,
+  "direct_minus_rule_ci": [
+   -0.12,
+   0.127
+  ],
+  "physics_minus_rule_ci": [
+   -0.006,
+   0.114
+  ],
+  "eta_only_minus_rule_ci": [
+   -0.035,
+   0.112
+  ]
+ },
+ "CoSb3": {
+  "pairs": 7210,
+  "papers": 213,
+  "direct": 0.622,
+  "physics": 0.617,
+  "eta_only": 0.557,
+  "rule": 0.551,
+  "direct_minus_rule_ci": [
+   0.003,
+   0.137
+  ],
+  "physics_minus_rule_ci": [
+   -0.007,
+   0.143
+  ],
+  "eta_only_minus_rule_ci": [
+   -0.08,
+   0.094
+  ]
+ }
+}

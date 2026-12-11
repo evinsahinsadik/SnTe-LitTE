@@ -1,0 +1,15 @@
+{
+ "dataset": "Bi2Te3",
+ "records": 3628,
+ "papers": 386,
+ "laboratories": 217,
+ "doped_share": 0.42723263506063947,
+ "validB_share": 0.9884233737596472,
+ "p_type_share": 0.5741455347298787,
+ "T": [
+  300,
+  400,
+  500,
+  600
+ ]
+}

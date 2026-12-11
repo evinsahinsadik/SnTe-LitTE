@@ -1,0 +1,23 @@
+{
+ "family": "GeTe",
+ "raw_rows": 2686,
+ "raw_samples": 749,
+ "raw_papers": 126,
+ "rows_with_all_four": 1897,
+ "rows_failed_consistency": 84,
+ "clean_rows": 2170,
+ "clean_samples": 630,
+ "clean_papers": 109,
+ "n_dopant_elements": 20,
+ "year_min": 2004,
+ "year_max": 2025,
+ "rows_le2019": 1372,
+ "rows_ge2020": 798,
+ "pristine_samples": 72,
+ "single_samples": 304,
+ "multi_samples": 254,
+ "noise_pairs": 4372,
+ "noise_median": 0.04733782104140602,
+ "noise_mean": 0.09222484814712907,
+ "global_rows": 58078
+}

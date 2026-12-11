@@ -1,0 +1,80 @@
+{
+ "as_published": {
+  "R2_withinT": {
+   "S": 0.2798,
+   "log sigma": 0.2772,
+   "kappa": 0.3488,
+   "ZT": 0.0771
+  },
+  "R2_pooled": {
+   "S": 0.7157,
+   "log sigma": 0.644,
+   "kappa": 0.6925,
+   "ZT": 0.7322
+  },
+  "wp_rho_median": {
+   "S": 0.7571,
+   "log sigma": 0.8393,
+   "kappa": 0.9,
+   "ZT": 0.6
+  },
+  "papers_ranked": 32,
+  "physics_route_R2_withinT": {
+   "direct": 0.0771,
+   "physics": 0.1075,
+   "eta predicted, B at T-mean": 0.1776,
+   "eta oracle, B predicted": 0.6181,
+   "eta": 0.0567,
+   "log B": -0.4059
+  },
+  "eta_logB_rho": {
+   "direct": 0.5535,
+   "physics": 0.5272,
+   "eta predicted, B at T-mean": 0.5407,
+   "eta oracle, B predicted": 0.826,
+   "eta": 0.6352,
+   "log B": 0.1798
+  },
+  "rank_rows": 128
+ },
+ "with_excluded_paper": {
+  "R2_withinT": {
+   "S": 0.2809,
+   "log sigma": 0.2549,
+   "kappa": 0.3337,
+   "ZT": 0.0803
+  },
+  "R2_pooled": {
+   "S": 0.7173,
+   "log sigma": 0.602,
+   "kappa": 0.6515,
+   "ZT": 0.7338
+  },
+  "wp_rho_median": {
+   "S": 0.7571,
+   "log sigma": 0.8393,
+   "kappa": 0.9,
+   "ZT": 0.6
+  },
+  "papers_ranked": 32,
+  "physics_route_R2_withinT": {
+   "direct": 0.0803,
+   "physics": 0.1093,
+   "eta predicted, B at T-mean": 0.1794,
+   "eta oracle, B predicted": 0.6187,
+   "eta": 0.0553,
+   "log B": -0.4002
+  },
+  "eta_logB_rho": {
+   "direct": 0.5546,
+   "physics": 0.527,
+   "eta predicted, B at T-mean": 0.5408,
+   "eta oracle, B predicted": 0.8261,
+   "eta": 0.6352,
+   "log B": 0.1774
+  },
+  "rank_rows": 128
+ },
+ "max_abs_change": 0.042,
+ "doi": "10.1007/s10854-024-12358-1"
+}

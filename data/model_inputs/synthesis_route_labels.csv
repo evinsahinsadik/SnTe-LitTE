@@ -1,0 +1,82 @@
+DOI,syn,con,T_C,time_min,density,conf,note
+10.1002/adma.201605887,Melting (+ quenching/annealing),Hot pressing,677.0,30.0,,high,"induction hot pressing, 950 K"
+10.1002/advs.201903493,Melting + ball milling,SPS / PAS,500.0,10.0,,medium,"melted ingot ball-milled and mixed with Zn4Sb3; SPS 773 K, 60 MPa"
+10.1002/aelm.201600019,Melting (+ quenching/annealing),Hot pressing,620.0,30.0,,high,"melting at 1253 K, quenching, annealing at 923 K for 72 h; HP 893 K, 70 MPa"
+10.1002/aenm.201100460,Melting (+ quenching/annealing),,,,,medium,"melting, annealing at 773 K for 5 days; consolidation not found"
+10.1002/aenm.201100613,Melting (+ quenching/annealing),,,,,medium,melting at 1010 °C in a sealed silica tube (rocking furnace); consolidation not found
+10.1002/aenm.201200083,Melting (+ quenching/annealing),,,,,medium,melting at 1050 °C in a carbon-coated silica tube; consolidation not found
+10.1002/aenm.202101122,Melting (+ quenching/annealing),Sintering (type not stated),500.0,,,medium,melting in an evacuated tube; sintering at 773 K under Ar (type not stated)
+10.1002/zaac.202000224,Melting (+ quenching/annealing),,,,,medium,"silica ampoule at 900–950 °C, air quenching, annealing at 500–550 °C"
+10.1007/s11664-012-1908-x,Mechanical alloying / ball milling,SPS / PAS,430.0,15.0,,high,"MA + PAS 703 K, 40 MPa"
+10.1007/s11664-015-4221-7,Melting + ball milling,SPS / PAS,350.0,15.0,,high,"melting at 900 °C, quenching, ball milling; SPS 350 °C"
+10.1007/s11664-016-4352-5,Melting (+ quenching/annealing),SPS / PAS,550.0,5.0,,high,"melting at 1273 K, liquid-N2 quenching; SPS 823 K"
+10.1007/s40145-021-0480-3,Melting (+ quenching/annealing),SPS / PAS,550.0,5.0,97.0,high,"melting + SPS 823 K, 50 MPa; density ~97%"
+10.1016/j.actamat.2016.11.049,Melting (+ quenching/annealing),SPS / PAS,650.0,5.0,,high,melting at 1423 K; SPS 923 K
+10.1016/j.cej.2020.124585,Melting (+ quenching/annealing),Hot pressing,580.0,10.0,,high,"melting in a quartz tube, air quenching; HP 853 K, 60 MPa"
+10.1016/j.cej.2020.126274,Solution (hydrothermal / solvothermal / microwave),,,,,medium,hydrothermal ion exchange (SnSe → SnTe nanosheets); consolidation not found
+10.1016/j.cej.2020.126925,Melting (+ quenching/annealing),SPS / PAS,500.0,5.0,,high,"melting at 1223 K, furnace cooling; SPS 773 K, 40 MPa"
+10.1016/j.cej.2020.127795,Melting (+ quenching/annealing),Hot pressing,580.0,,,high,melting at 1123 K in a rocking furnace; HP 853 K
+10.1016/j.jallcom.2013.10.217,Melting (+ quenching/annealing),Hot pressing,,,95.0,low,"SnTe induction-melted, ground and hot-pressed; density ~95% (given for SnSe)"
+10.1016/j.jallcom.2014.06.176,Mechanical alloying / ball milling,SPS / PAS,475.0,5.0,,high,"MA from elemental powders + SPS 748 K, 50 MPa"
+10.1016/j.jallcom.2017.02.283,Melting + ball milling,SPS / PAS,650.0,3.0,,high,melting + 25 h MA + SPS 923 K
+10.1016/j.jallcom.2020.155181,Melting (+ quenching/annealing),Hot pressing,500.0,,,high,melting at 1273 K in a sealed tube; HP 773 K
+10.1016/j.jallcom.2020.155568,Melting (+ quenching/annealing),SPS / PAS,,,,high,induction melting + melt spinning + SPS
+10.1016/j.jallcom.2021.162221,Melting (+ quenching/annealing),,,,,low,'sealed tube reactions' mentioned; no further details found
+10.1016/j.jcrysgro.2007.02.036,"Crystal growth (Bridgman, flux, etc.)",None (ingot / crystal),,,,high,vertical Bridgman crystal growth
+10.1016/j.jmat.2015.09.001,Melting (+ quenching/annealing),Hot pressing,627.0,,,high,"melting at 1123 K, quenching, annealing at 950 K for 3 days; HP 900 K"
+10.1016/j.jmat.2016.05.001,"Crystal growth (Bridgman, flux, etc.)",None (ingot / crystal),,,,medium,"zone melting, 1123 K, 25 mm/h"
+10.1016/j.jmst.2020.12.063,Melting (+ quenching/annealing),Hot pressing,550.0,60.0,,high,"melting at 950 °C, water quenching; HP 550 °C, 80 MPa"
+10.1016/j.jmst.2021.01.040,Melting (+ quenching/annealing),SPS / PAS,500.0,2.0,,high,solid-state reaction in a quartz tube (1273 K); SPS 773 K
+10.1016/j.jssc.2016.02.012,Melting (+ quenching/annealing),,,,96.0,medium,"melting at 900 °C in a quartz tube; pellet density 96%, pressing method not stated"
+10.1016/j.jssc.2021.122605,Solution (hydrothermal / solvothermal / microwave),SPS / PAS,500.0,5.0,,high,solvothermal (MXene/SnTe) + SPS 500 °C
+10.1016/j.matdes.2016.06.084,Melting (+ quenching/annealing),,,,,medium,melting at 1323 K in a carbon-coated quartz tube; consolidation not found
+10.1016/j.matlet.2018.07.132,Melting (+ quenching/annealing),SPS / PAS,500.0,5.0,,high,"melting in an evacuated tube; SPS 773 K, 60 MPa"
+10.1016/j.mtphys.2021.100340,Mechanical alloying / ball milling,,,,,medium,mechanical alloying at room temperature; consolidation not found
+10.1016/j.nanoen.2016.08.008,Solution (hydrothermal / solvothermal / microwave),SPS / PAS,,,,high,microwave hydrothermal + SPS (MA powders also made for comparison)
+10.1016/j.nanoen.2019.104261,Melting (+ quenching/annealing),SPS / PAS,650.0,5.0,,high,"melting at 1273 K, water quenching; SPS 923 K, 40 MPa"
+10.1016/j.nanoen.2019.104395,Melting (+ quenching/annealing),SPS / PAS,550.0,5.0,,high,"melting at 1323 K, brine quenching; SPS 823 K, 40 MPa"
+10.1016/j.nanoen.2020.104832,Melting (+ quenching/annealing),SPS / PAS,500.0,5.0,,high,"melting; SPS 773 K, 40 MPa"
+10.1016/j.nanoen.2020.105198,Melting (+ quenching/annealing),SPS / PAS,600.0,8.0,,high,"melting at 1023 K + annealing; SPS 873 K, 50 MPa"
+10.1021/acs.chemmater.6b04076,,Hot pressing,,,,low,SI only: 'after hot pressing'
+10.1021/acsami.0c03315,,SPS / PAS,,,,low,SI only: 'after SPS process'
+10.1021/acsami.0c13651,Solution (hydrothermal / solvothermal / microwave),,,,,medium,SI only: solvothermal synthesis
+10.1021/acsami.7b06083,Solution (hydrothermal / solvothermal / microwave),,,,,medium,SI only: microwave solvothermal
+10.1021/acsenergylett.8b00137,Melting (+ quenching/annealing),SPS / PAS,500.0,5.0,,high,melting at 1273 K; SPS 773 K
+10.1021/acsenergylett.9b01093,Melting (+ quenching/annealing),,,,,medium,"quartz tube at 1173 K, slow cooling; consolidation not found"
+10.1021/jacs.0c05650,,SPS / PAS,,,,low,SI only: 'samples prepared by SPS'
+10.1021/jacs.1c02346,Melting (+ quenching/annealing),SPS / PAS,550.0,5.0,,high,"melting at 1423 K; SPS 823 K, 40 MPa"
+10.1038/am.2017.8,Melting (+ quenching/annealing),Hot pressing,580.0,40.0,,high,"melting at 1073 K, quenching, annealing at 873 K; HP 853 K, 80 MPa"
+10.1063/1.5116882,Melting (+ quenching/annealing),,,,,medium,"melting at 1223 K, water quenching; consolidation not found"
+10.1073/pnas.1305735110,Mechanical alloying / ball milling,Hot pressing,,,,high,direct high-energy ball milling of the elements + HP (undoped SnTe also by melting)
+10.1111/jace.15088,Mechanical alloying / ball milling,SPS / PAS,450.0,120.0,,high,"MA + ZnO + PAS 723 K, 45 MPa"
+10.3390/ma10030233,Solution (hydrothermal / solvothermal / microwave),SPS / PAS,,,,high,surfactant-free solution synthesis + SPS
+10.1016/j.jmst.2021.02.012,Melting (+ quenching/annealing),Hot pressing,600.0,30.0,95.0,high,"SI (mmc1): melting at 1123 K for 12 h, quenching, annealing at 873 K for 2 days; induction HP 873 K, 60 MPa; density >95%"
+10.1063/1.4959845,Melting (+ quenching/annealing),Hot pressing,650.0,30.0,95.0,high,"melting in a quartz tube, quenching, annealing at 973 K for 120 h; HP 923 K, 40 MPa; density ≥95%"
+10.1063/1.5018477,Melting (+ quenching/annealing),SPS / PAS,,,,medium,'conventional solid-solution method' + SPS (melting assumed)
+10.1063/1.4963728,Melting (+ quenching/annealing),Cold pressing + sintering,,,,medium,"Sn1.03Te; melting at 1073 K in a sealed ampoule, water quenching; pellets annealed"
+10.1063/1.1689396,Other,,,,,high,no experimental synthesis: compatibility-factor calculation using literature data
+10.1021/acsami.0c03349,Melting (+ quenching/annealing),Hot pressing,550.0,,,high,"melting at 850 °C for 10 h, air quenching; HP 550 °C under Ar"
+10.1039/c4ee01463d,Melting (+ quenching/annealing),SPS / PAS,500.0,5.0,97.0,high,"melting at 1273 K, water quenching; SPS 773 K, 40 MPa; density >97%"
+10.1039/c4ra06042c,Melting + ball milling,Hot pressing,,30.0,,high,"melting at 1073 K, quenching, annealing at 923 K for 72 h, ball milling for 1 h; vacuum HP 30 MPa"
+10.1039/c5ee02423d,Melting (+ quenching/annealing),SPS / PAS,550.0,10.0,97.0,high,"melting at 1423 K, air quenching; SPS 823 K, 60 MPa; density >97%"
+10.1039/c5ta05535k,"Crystal growth (Bridgman, flux, etc.)",None (ingot / crystal),,,,high,"zone melting 1123 K, 25 mm/h"
+10.1039/c5tc01573a,Other,SPS / PAS,450.0,5.0,,high,"solid-state reaction: cold-pressed pellet in a sealed tube at 673 K for 2 days; PAS 450 °C, 40 MPa"
+10.1039/c6ee00728g,Melting (+ quenching/annealing),,,,97.0,medium,"melting at 900 °C in a sealed tube; pellet density ~97%, pressing method not stated"
+10.1039/c6ra02658c,"Crystal growth (Bridgman, flux, etc.)",None (ingot / crystal),,,,high,rocking furnace at 1123 K + zone melting 25 mm/h
+10.1039/c6ta04240f,Melting (+ quenching/annealing),Hot pressing,500.0,120.0,,high,"melting at 1173 K for 12 h, quenching; HP 773 K, 90 MPa, 2 h"
+10.1039/c6ta09941f,Melting (+ quenching/annealing),Hot pressing,400.0,60.0,,high,"melting at 1000 °C for 12 h, slow cooling; HP 400 °C, 70 MPa, 1 h"
+10.1039/c7ta03359a,Melting (+ quenching/annealing),SPS / PAS,,,,high,"melting at 1353 K, quenching; SPS (temperature not stated)"
+10.1039/c7ta09117f,Melting (+ quenching/annealing),SPS / PAS,500.0,5.0,,high,"melting at 1273 K in a double quartz tube; SPS 773 K, 50 MPa"
+10.1039/c7tc00009j,Melting (+ quenching/annealing),,,,97.0,medium,"melting at 1323 K in a sealed tube, annealing; pellet density ~97%, pressing method not stated"
+10.1039/c7tc02162c,Melting (+ quenching/annealing),Hot pressing,585.0,10.0,,high,"melting at 1123 K in a rocking furnace; HP 858 K, 60 MPa"
+10.1039/c8ee03162b,Melting (+ quenching/annealing),SPS / PAS,,,,medium,ingot samples + grinding and SPS (Sn0.57Sb0.13Ge0.3Te); synthesis details in the SI
+10.1039/c9nr09331a,Melting + ball milling,SPS / PAS,,,,high,Sn1.03Te: ball milling + sealed tube at 1173 K + grinding + SPS
+10.1039/c9ta11614a,Solution (hydrothermal / solvothermal / microwave),SPS / PAS,550.0,5.0,,high,"solvothermal 230 °C, 24 h; SPS 823 K, 50 MPa"
+10.1039/c9tc06490g,Melting (+ quenching/annealing),Hot pressing,500.0,,,high,"sealed tube at 1173 K, 15 h; HP 773 K"
+10.1021/acs.chemmater.5b02329,Mechanical alloying / ball milling,Other,,,,high,"MA nanopowders; cold pressing/annealing, HP and short sintering compared"
+10.1021/acs.chemmater.5b03708,Melting (+ quenching/annealing),SPS / PAS,500.0,5.0,,high,"melting in rocking tubes; SPS 773 K, 40 MPa"
+10.1039/d0nr00495b,Solution (hydrothermal / solvothermal / microwave),SPS / PAS,500.0,,,high,hydrothermal synthesis (chloride salts + Te); SPS 773 K
+10.1039/d0se01081b,Melting (+ quenching/annealing),Hot pressing,550.0,60.0,,high,"melting at 950 °C in a rocking furnace, water quenching; vacuum HP 550 °C, 80 MPa, 1 h"
+10.1039/d1tc01676h,Melting (+ quenching/annealing),Hot pressing,500.0,60.0,,high,"melting at 1173 K in a rocking furnace, water quenching; DC HP 773 K, 80 MPa, 1 h"
+10.1021/ja500860m,Melting (+ quenching/annealing),SPS / PAS,,,,high,"melting at 1273–1423 K, ice-water quenching; SPS"
+10.1021/jacs.5b13276,Melting (+ quenching/annealing),SPS / PAS,650.0,5.0,,high,"melting at 1423 K, furnace cooling; SPS 923 K, 40 MPa"

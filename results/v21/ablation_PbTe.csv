@@ -1,0 +1,19 @@
+scheme,quantity,R2,rho,MAE,dataset
+laboratory,direct,-0.043,0.317,0.18,PbTe
+laboratory,eta,-0.215,0.344,1.341,PbTe
+laboratory,eta and B at T-mean,-0.053,-0.173,0.192,PbTe
+laboratory,"eta at T-mean, B predicted",-0.259,0.169,0.203,PbTe
+laboratory,"eta oracle, B predicted",0.097,0.545,0.164,PbTe
+laboratory,"eta predicted, B at T-mean",-0.093,0.035,0.194,PbTe
+laboratory,"eta predicted, B oracle",0.408,0.726,0.109,PbTe
+laboratory,log B,-0.643,0.19,0.668,PbTe
+laboratory,physics,-0.272,0.178,0.202,PbTe
+paper,direct,-0.003,0.358,0.174,PbTe
+paper,eta,-0.136,0.4,1.278,PbTe
+paper,eta and B at T-mean,-0.033,-0.148,0.19,PbTe
+paper,"eta at T-mean, B predicted",-0.126,0.204,0.196,PbTe
+paper,"eta oracle, B predicted",0.236,0.596,0.153,PbTe
+paper,"eta predicted, B at T-mean",-0.056,0.075,0.19,PbTe
+paper,"eta predicted, B oracle",0.458,0.754,0.103,PbTe
+paper,log B,-0.304,0.237,0.61,PbTe
+paper,physics,-0.118,0.253,0.191,PbTe

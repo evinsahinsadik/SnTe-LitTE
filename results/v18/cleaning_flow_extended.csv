@@ -1,0 +1,13 @@
+step,records,papers,removed,added
+Starrydata2 curves containing Sn and Te,,229,,
+excluding 1 paper with calculated values,,228,,
+"composition rule (Sn+Te >= 85 at.%, 0.6 <= Sn/Te <= 1.6)",,109,,
+"interpolated records, all sources (Starrydata2 + ESTM + teMatDb + 27 digitised)",5518.0,147,,
+"records with S, sigma and kappa",4401.0,134,,
+0 < kappa < 50 W/mK,4401.0,134,0.0,
+sigma > 0 and |S| < 1500 uV/K,4396.0,134,5.0,
+reported ZT within 25% of S2sigmaT/kappa,4100.0,134,296.0,
+0 < ZT < 3.5,4100.0,134,0.0,
+"duplicate records (same paper, sample, temperature) averaged",4100.0,134,0.0,
+"+ peak points from the review (in family, consistent within 25%)",4161.0,194,,61.0
+"corrections (Gd->Ge, ZdS->ZnS), graphene composite removed",4160.0,193,1.0,

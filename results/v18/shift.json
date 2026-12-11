@@ -1,0 +1,15 @@
+{
+ "new_samples": 199,
+ "share_element_set_in_core": 0.6834170854271356,
+ "share_with_element_absent_from_core": 0.03015075376884422,
+ "nn_distance_new_median": 0.0049999999999999845,
+ "nn_distance_core_leave_paper_out_median": 0.004685809999999997,
+ "adversarial_AUC": 0.4714096959458565,
+ "ZT600_core_median": 0.2998251356671586,
+ "ZT600_new_median": 0.34757575030334464,
+ "doped_share_core": 0.8208409506398537,
+ "doped_share_new": 0.8542713567839196,
+ "mean_dopants_core": 1.4442413162705667,
+ "mean_dopants_new": 1.4170854271356783,
+ "years_new": null
+}

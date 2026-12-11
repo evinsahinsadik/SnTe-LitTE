@@ -1,0 +1,23 @@
+{
+ "family": "PbTe",
+ "raw_rows": 5093,
+ "raw_samples": 1444,
+ "raw_papers": 248,
+ "rows_with_all_four": 2274,
+ "rows_failed_consistency": 183,
+ "clean_rows": 3076,
+ "clean_samples": 914,
+ "clean_papers": 175,
+ "n_dopant_elements": 31,
+ "year_min": 2002,
+ "year_max": 2024,
+ "rows_le2019": 2680,
+ "rows_ge2020": 396,
+ "pristine_samples": 98,
+ "single_samples": 269,
+ "multi_samples": 547,
+ "noise_pairs": 5259,
+ "noise_median": 0.22510481225863554,
+ "noise_mean": 0.2890882661436116,
+ "global_rows": 57117
+}

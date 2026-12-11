@@ -1,0 +1,34 @@
+{
+ "extended": 4160,
+ "extended_papers": 193,
+ "core": 2641,
+ "independent": 1001,
+ "remaining": 518,
+ "remaining_by_category": {
+  "Starrydata2 records at 300-800 K of core papers": {
+   "records": 100,
+   "papers": 14
+  },
+  "Starrydata2 records at 300-800 K of other papers": {
+   "records": 51,
+   "papers": 5
+  },
+  "records at 850-900 K": {
+   "records": 307,
+   "papers": 43
+  },
+  "review peak points": {
+   "records": 60,
+   "papers": 59
+  }
+ },
+ "records_850_900_by_source": {
+  "ESTM": 8,
+  "Starrydata2": 299
+ },
+ "starrydata_300_800_outside_core": {
+  "records": 151,
+  "no_reported_ZT": 124,
+  "formula_without_magpie_only": 27
+ }
+}

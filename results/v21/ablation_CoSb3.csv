@@ -1,0 +1,19 @@
+scheme,quantity,R2,rho,MAE,dataset
+laboratory,direct,0.476,0.705,0.112,CoSb3
+laboratory,eta,0.323,0.628,0.845,CoSb3
+laboratory,eta and B at T-mean,-0.271,-0.153,0.192,CoSb3
+laboratory,"eta at T-mean, B predicted",0.349,0.658,0.125,CoSb3
+laboratory,"eta oracle, B predicted",0.535,0.755,0.102,CoSb3
+laboratory,"eta predicted, B at T-mean",-0.101,0.273,0.173,CoSb3
+laboratory,"eta predicted, B oracle",0.871,0.943,0.043,CoSb3
+laboratory,log B,0.398,0.689,0.494,CoSb3
+laboratory,physics,0.408,0.673,0.116,CoSb3
+paper,direct,0.482,0.712,0.11,CoSb3
+paper,eta,0.343,0.637,0.841,CoSb3
+paper,eta and B at T-mean,-0.246,-0.109,0.19,CoSb3
+paper,"eta at T-mean, B predicted",0.358,0.662,0.124,CoSb3
+paper,"eta oracle, B predicted",0.54,0.759,0.101,CoSb3
+paper,"eta predicted, B at T-mean",-0.085,0.283,0.172,CoSb3
+paper,"eta predicted, B oracle",0.873,0.942,0.042,CoSb3
+paper,log B,0.413,0.7,0.484,CoSb3
+paper,physics,0.412,0.676,0.115,CoSb3

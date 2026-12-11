@@ -1,0 +1,15 @@
+{
+ "dataset": "PbTe",
+ "records": 2091,
+ "papers": 132,
+ "laboratories": 74,
+ "doped_share": 0.9100908656145384,
+ "validB_share": 0.9966523194643712,
+ "p_type_share": 0.3519846963175514,
+ "T": [
+  300,
+  400,
+  500,
+  600
+ ]
+}

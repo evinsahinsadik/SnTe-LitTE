@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the article and this repository. Data: CC BY 4.0; code: MIT (see LICENSE)."
+title: "SnTe-LitTE: data, code and frozen predictions for 'Which Design Rules Transfer Across Laboratories in SnTe Thermoelectrics?'"
+type: dataset
+authors:
+  - family-names: "Başar Boz"
+    given-names: "Reyhan"
+    affiliation: "Kütahya Dumlupınar University; Koç University Boron and Advanced Materials Application and Research Center (KUBAM)"
+  - family-names: "Şahin Sadık"
+    given-names: "Evin"
+    affiliation: "Kütahya Dumlupınar University; University of Mons"
+  - family-names: "Aydemir"
+    given-names: "Umut"
+    affiliation: "Koç University"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/evinsahinsadik/SnTe-LitTE"
+url: "https://github.com/evinsahinsadik/SnTe-LitTE"
+keywords: [SnTe, thermoelectric materials, machine learning, transferability, quality factor, Fermi level, frozen predictions]

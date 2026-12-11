@@ -1,0 +1,7 @@
+route,papers,records,papers_800_900,papers_Mn,papers_Sb,papers_Ag_phase
+Ball milling (MA or melting + BM),13,378,7,2,4,1
+Melting + SPS,30,1360,23,6,12,2
+Melting + hot pressing,20,523,13,5,3,1
+"Melting, other consolidation",16,440,8,4,3,1
+"Solution, crystal growth or other",18,466,13,2,4,0
+unknown,96,993,69,22,20,10

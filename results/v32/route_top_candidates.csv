@@ -1,0 +1,26 @@
+route,rank,composition,ZT,q10,q90
+Ball milling (MA or melting + BM),1,Bi 0.03 + Zn 0.077 + 5 mol% AgSbTe2,1.3944558,1.2474494,1.548333
+Ball milling (MA or melting + BM),2,Bi 0.03 + Zn 0.077 + 7 mol% AgSbTe2,1.3922794,1.2136064,1.5296665
+Ball milling (MA or melting + BM),3,Bi 0.03 + Zn 0.077 + 10 mol% AgSbTe2,1.3824601,1.2385631,1.500349
+Ball milling (MA or melting + BM),4,Bi 0.03 + Zn 0.077 + 5 mol% AgBiTe2,1.3583086,1.209966,1.5445405
+Ball milling (MA or melting + BM),5,Bi 0.03 + Zn 0.077 + 7 mol% AgBiTe2,1.3409574,1.1594559,1.5389988
+Melting + SPS,1,Bi 0.03 + Zn 0.077 + 5 mol% AgSbTe2,1.3988347,1.2088884,1.5650187
+Melting + SPS,2,Bi 0.03 + Zn 0.077 + 7 mol% AgSbTe2,1.397575,1.2225289,1.5753685
+Melting + SPS,3,Bi 0.03 + Zn 0.077 + 10 mol% AgSbTe2,1.3905594,1.2081304,1.5520501
+Melting + SPS,4,Bi 0.03 + Zn 0.077 + 5 mol% AgBiTe2,1.3689438,1.1931096,1.5448378
+Melting + SPS,5,Bi 0.03 + Zn 0.077 + 7 mol% AgBiTe2,1.3475131,1.1512767,1.5350384
+Melting + hot pressing,1,Bi 0.03 + Zn 0.077 + 5 mol% AgSbTe2,1.3976768,1.2338986,1.5682005
+Melting + hot pressing,2,Bi 0.03 + Zn 0.077 + 7 mol% AgSbTe2,1.3956982,1.2334088,1.5624056
+Melting + hot pressing,3,Bi 0.03 + Zn 0.077 + 10 mol% AgSbTe2,1.385593,1.2193705,1.5417398
+Melting + hot pressing,4,Bi 0.03 + Zn 0.077 + 5 mol% AgBiTe2,1.3702865,1.2068973,1.5579503
+Melting + hot pressing,5,Bi 0.03 + Zn 0.077 + 7 mol% AgBiTe2,1.3471748,1.1667154,1.5297763
+"Melting, other consolidation",1,Bi 0.03 + Zn 0.077 + 5 mol% AgSbTe2,1.4079015,1.2630419,1.5617304
+"Melting, other consolidation",2,Bi 0.03 + Zn 0.077 + 7 mol% AgSbTe2,1.405454,1.2357223,1.56818
+"Melting, other consolidation",3,Bi 0.03 + Zn 0.077 + 10 mol% AgSbTe2,1.3936098,1.2109548,1.525312
+"Melting, other consolidation",4,Bi 0.03 + Zn 0.077 + 5 mol% AgBiTe2,1.3702638,1.1957121,1.5444083
+"Melting, other consolidation",5,Bi 0.03 + Zn 0.077 + 7 mol% AgBiTe2,1.3478827,1.1653315,1.5360669
+"Solution, crystal growth or other",1,Bi 0.03 + Zn 0.077 + 5 mol% AgSbTe2,1.4155521,1.251849,1.5797806
+"Solution, crystal growth or other",2,Bi 0.03 + Zn 0.077 + 7 mol% AgSbTe2,1.4124545,1.2272936,1.5813397
+"Solution, crystal growth or other",3,Bi 0.03 + Zn 0.077 + 10 mol% AgSbTe2,1.4011083,1.2158191,1.5494106
+"Solution, crystal growth or other",4,Bi 0.03 + Zn 0.077 + 5 mol% AgBiTe2,1.3788458,1.2187295,1.5533016
+"Solution, crystal growth or other",5,Bi 0.03 + Zn 0.077 + 7 mol% AgBiTe2,1.3529395,1.1657597,1.5395296

@@ -1,0 +1,17 @@
+{
+ "dataset": "SnTe800",
+ "records": 2641,
+ "papers": 90,
+ "laboratories": 56,
+ "doped_share": 0.8330177962892844,
+ "validB_share": 0.9746308216584627,
+ "p_type_share": 1.0,
+ "T": [
+  300,
+  400,
+  500,
+  600,
+  700,
+  800
+ ]
+}

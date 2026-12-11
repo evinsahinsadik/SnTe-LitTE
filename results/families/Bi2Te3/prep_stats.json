@@ -1,0 +1,23 @@
+{
+ "family": "Bi2Te3",
+ "raw_rows": 7554,
+ "raw_samples": 3306,
+ "raw_papers": 761,
+ "rows_with_all_four": 3863,
+ "rows_failed_consistency": 235,
+ "clean_rows": 4511,
+ "clean_samples": 1945,
+ "clean_papers": 466,
+ "n_dopant_elements": 38,
+ "year_min": 2001,
+ "year_max": 2024,
+ "rows_le2019": 3367,
+ "rows_ge2020": 1144,
+ "pristine_samples": 1174,
+ "single_samples": 556,
+ "multi_samples": 215,
+ "noise_pairs": 26581,
+ "noise_median": 0.22526574654450526,
+ "noise_mean": 0.2796332113962751,
+ "global_rows": 55717
+}

@@ -1,0 +1,13 @@
+scheme,model,R2_withinT,pair_acc,rho_wp,rho_pos,top1,dev_MAE,k1_MAE
+laboratory,ABSREL lam=1,-0.027,0.645,0.385,0.769,0.271,0.059,0.092
+laboratory,ABSREL lam=4,-0.239,0.641,0.389,0.768,0.265,0.058,0.091
+laboratory,M0 direct,-0.094,0.645,0.38,0.766,0.287,0.06,0.093
+laboratory,MEGB mixed effects,-0.109,0.65,0.395,0.778,0.285,0.059,0.093
+laboratory,RANK pairwise,,0.662,0.426,0.794,0.295,,
+laboratory,REL only,0.003,0.64,0.387,0.771,0.262,0.059,0.093
+paper,ABSREL lam=1,0.071,0.649,0.395,0.77,0.282,0.058,0.091
+paper,ABSREL lam=4,-0.138,0.647,0.393,0.768,0.275,0.057,0.089
+paper,M0 direct,0.0,0.649,0.384,0.759,0.292,0.059,0.093
+paper,MEGB mixed effects,-0.022,0.652,0.39,0.768,0.294,0.058,0.092
+paper,RANK pairwise,,0.658,0.414,0.777,0.294,,
+paper,REL only,0.071,0.639,0.392,0.778,0.278,0.058,0.091

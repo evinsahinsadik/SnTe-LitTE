@@ -1,0 +1,28 @@
+{
+ "spearman_direct_vs_physics_23": 0.8484546360917247,
+ "spearman_direct_vs_etaonly_23": 0.625124626121635,
+ "best_direct": [
+  0.12,
+  0.06,
+  0.05
+ ],
+ "best_physics": [
+  0.15,
+  0.09,
+  0.1
+ ],
+ "best_etaonly": [
+  0.15,
+  0.09,
+  0.0
+ ],
+ "effect_Mn_ZT_873": 0.02634237500000003,
+ "effect_Sb_ZT_873": 0.0037834250000001735,
+ "effect_AgSbTe2_ZT_873": 0.2514408749999999,
+ "effect_Mn_ZT_873_physics": 0.09129258066214274,
+ "effect_Sb_ZT_873_physics": 0.03939483227213447,
+ "effect_AgSbTe2_ZT_873_physics": 0.42815477262127466,
+ "effect_Mn_ZT_873_eta_only": 0.043316842397310484,
+ "effect_Sb_ZT_873_eta_only": 0.034922893717952874,
+ "effect_AgSbTe2_ZT_873_eta_only": 0.018029837661319048
+}

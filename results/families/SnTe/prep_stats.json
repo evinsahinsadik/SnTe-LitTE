@@ -1,0 +1,23 @@
+{
+ "family": "SnTe",
+ "raw_rows": 2808,
+ "raw_samples": 766,
+ "raw_papers": 111,
+ "rows_with_all_four": 1967,
+ "rows_failed_consistency": 207,
+ "clean_rows": 2178,
+ "clean_samples": 636,
+ "clean_papers": 97,
+ "n_dopant_elements": 21,
+ "year_min": 2004,
+ "year_max": 2024,
+ "rows_le2019": 1301,
+ "rows_ge2020": 877,
+ "pristine_samples": 104,
+ "single_samples": 217,
+ "multi_samples": 315,
+ "noise_pairs": 6247,
+ "noise_median": 0.022090036210933348,
+ "noise_mean": 0.037539885877281895,
+ "global_rows": 57982
+}

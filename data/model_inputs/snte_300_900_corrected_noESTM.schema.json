@@ -1,0 +1,22 @@
+{
+ "dtypes": {
+  "SID": "object",
+  "sample_id": "object",
+  "T": "int64",
+  "comp": "object",
+  "S": "float64",
+  "sigma": "float64",
+  "kappa": "float64",
+  "ZT": "float64",
+  "src": "object",
+  "ex": "json",
+  "nd": "int64",
+  "raw": "object",
+  "ph_frac": "float64",
+  "ph": "object",
+  "ph_class": "object"
+ },
+ "none_cols": [
+  "ph"
+ ]
+}

@@ -1,0 +1,43 @@
+,,,R2_perT,R2_perT,MAE,MAE
+,,,mean,std,mean,std
+scheme,method,k,,,,
+last author,direct,0,-0.204,0.075,0.109,0.002
+last author,direct,1,-0.204,0.075,0.109,0.002
+last author,direct,2,-0.204,0.075,0.109,0.002
+last author,direct,3,-0.204,0.075,0.109,0.002
+last author,direct+add,1,-0.373,0.376,0.104,0.007
+last author,direct+add,2,0.096,0.117,0.09,0.004
+last author,direct+add,3,0.232,0.095,0.085,0.003
+last author,direct+mult,1,-20.647,36.646,0.114,0.022
+last author,direct+mult,2,-16.14,38.973,0.098,0.018
+last author,direct+mult,3,-5.441,11.508,0.087,0.009
+last author,physics,0,0.097,0.09,0.108,0.005
+last author,physics,1,0.097,0.09,0.108,0.005
+last author,physics,2,0.097,0.09,0.108,0.005
+last author,physics,3,0.097,0.09,0.108,0.005
+last author,physics+B,1,0.012,0.136,0.112,0.007
+last author,physics+B,2,0.069,0.117,0.108,0.006
+last author,physics+B,3,0.077,0.12,0.107,0.006
+last author,physics+eta+B,1,-0.354,0.6,0.108,0.01
+last author,physics+eta+B,2,0.029,0.263,0.095,0.006
+last author,physics+eta+B,3,0.142,0.148,0.089,0.005
+paper,direct,0,-0.126,0.111,0.107,0.004
+paper,direct,1,-0.126,0.111,0.107,0.004
+paper,direct,2,-0.126,0.111,0.107,0.004
+paper,direct,3,-0.126,0.111,0.107,0.004
+paper,direct+add,1,-0.314,0.342,0.101,0.006
+paper,direct+add,2,0.105,0.122,0.088,0.003
+paper,direct+add,3,0.244,0.088,0.083,0.003
+paper,direct+mult,1,-24.714,36.844,0.114,0.022
+paper,direct+mult,2,-16.425,39.22,0.096,0.018
+paper,direct+mult,3,-7.341,16.895,0.086,0.008
+paper,physics,0,0.173,0.036,0.105,0.003
+paper,physics,1,0.173,0.036,0.105,0.003
+paper,physics,2,0.173,0.036,0.105,0.003
+paper,physics,3,0.173,0.036,0.105,0.003
+paper,physics+B,1,0.029,0.107,0.111,0.006
+paper,physics+B,2,0.086,0.095,0.108,0.006
+paper,physics+B,3,0.099,0.086,0.107,0.005
+paper,physics+eta+B,1,-0.393,0.624,0.106,0.01
+paper,physics+eta+B,2,0.011,0.275,0.094,0.006
+paper,physics+eta+B,3,0.152,0.182,0.088,0.005

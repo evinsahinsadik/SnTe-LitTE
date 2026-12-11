@@ -1,0 +1,23 @@
+{
+ "family": "CoSb3",
+ "raw_rows": 7097,
+ "raw_samples": 2010,
+ "raw_papers": 400,
+ "rows_with_all_four": 3942,
+ "rows_failed_consistency": 382,
+ "clean_rows": 4668,
+ "clean_samples": 1414,
+ "clean_papers": 325,
+ "n_dopant_elements": 40,
+ "year_min": 1995,
+ "year_max": 2023,
+ "rows_le2019": 4494,
+ "rows_ge2020": 174,
+ "pristine_samples": 160,
+ "single_samples": 484,
+ "multi_samples": 770,
+ "noise_pairs": 12389,
+ "noise_median": 0.06191189508421093,
+ "noise_mean": 0.13161818096718414,
+ "global_rows": 55462
+}

@@ -1,0 +1,36 @@
+{
+ "AgSbTe2_phase_records": 3,
+ "AgSbTe2_phase_papers": 3,
+ "Ag_class_phase_papers": 15,
+ "Ag_class_phase_records": 141,
+ "Ag_class_phase_papers_800": 10,
+ "Ag_class_phases": {
+  "AgBiTe2": 3,
+  "AgCl": 3,
+  "AgSbTe2": 3,
+  "Ag0.366Sb0.558Te": 2,
+  "AgBiSe2": 1,
+  "AgBiS2": 1,
+  "Ag2S": 1,
+  "AgSnSe2": 1
+ },
+ "AgSb_codoped_papers": 13,
+ "AgSb_codoped_papers_800": 8,
+ "MnSb_papers": 7,
+ "MnSb_Sb_range": [
+  0.028571420000000004,
+  0.16
+ ],
+ "MnSb_Mn_range": [
+  0.014285720000000002,
+  0.12
+ ],
+ "MnBi_papers": 9,
+ "Mn_papers": 41,
+ "Sb_papers": 46,
+ "In_papers": 37,
+ "Bi_papers": 38,
+ "Cd_papers": 15,
+ "Mn_papers_800": 28,
+ "In_papers_800": 31
+}

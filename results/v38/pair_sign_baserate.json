@@ -1,0 +1,20 @@
+{
+ "pairs": 342,
+ "papers": 25,
+ "sign_agree": 0.9590643274853801,
+ "meas_positive": 0.9619883040935673,
+ "pred_positive": 0.9970760233918129,
+ "n_meas_negative": 13,
+ "agree_meas_negative": 0.0,
+ "agree_abs_meas_ge_0p3": 1.0,
+ "agree_abs_meas_lt_0p3": 0.9317073170731708,
+ "dd_pairs": 1729,
+ "dd_papers": 41,
+ "dd_sign_agree": 0.6766917293233082,
+ "dd_sign_agree_abs_ge_0p1": 0.7132024977698483,
+ "dd_n_abs_ge_0p1": 1121,
+ "dd_sign_agree_ci95": [
+  0.6090477310256893,
+  0.7464618880430502
+ ]
+}

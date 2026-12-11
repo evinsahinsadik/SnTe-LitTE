@@ -1,0 +1,12 @@
+{
+ "dtypes": {
+  "SID": "int64",
+  "sample_id": "int64",
+  "T": "int64",
+  "S_uVK": "float64",
+  "sigma_Scm": "float64",
+  "kappa": "float64",
+  "DOI": "object"
+ },
+ "none_cols": []
+}

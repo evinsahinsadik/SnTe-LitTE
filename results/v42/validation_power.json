@@ -1,0 +1,28 @@
+{
+ "candidates": 7,
+ "gain_range": [
+  0.26,
+  0.33
+ ],
+ "mean_gain": 0.291,
+ "power_per_candidate": [
+  0.26,
+  0.33
+ ],
+ "power_mean_gain": 0.899,
+ "coverage_ge9_of14": {
+  "0.8": 0.956,
+  "0.5": 0.212,
+  "0.38": 0.042
+ },
+ "coverage_ge12_of14_at_0p8": 0.448,
+ "order_positive_without_phase": 0.716,
+ "order_positive_with_phase": 0.716,
+ "both_positive": 0.516,
+ "model_order_at_least_dopant_order": [
+  0.698,
+  0.696
+ ],
+ "simulations": 20000,
+ "seed": 71
+}

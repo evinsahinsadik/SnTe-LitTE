@@ -1,0 +1,6 @@
+route,papers,papers_800_900,applicability,pristine_873,host_873,host_AgSbTe2_5,AgSbTe2_effect,Mn_effect,Sb_effect,best,best_ZT
+Ball milling (MA or melting + BM),13,7,inside,0.5561265,1.072696,1.2754012,0.20270526,0.03979516,0.020030499,Bi 0.03 + Zn 0.077 + 5% AgSbTe2,1.3944558
+Melting + SPS,30,23,inside,0.5507098,1.044998,1.2516576,0.20665956,0.03735149,0.02236557,Bi 0.03 + Zn 0.077 + 5% AgSbTe2,1.3988347
+Melting + hot pressing,20,13,inside,0.5448581,1.0451467,1.2454537,0.20030701,0.04023087,0.02044022,Bi 0.03 + Zn 0.077 + 5% AgSbTe2,1.3976768
+"Melting, other consolidation",16,8,inside,0.5567599,1.0312415,1.2519383,0.2206968,0.013212681,0.021261215,Bi 0.03 + Zn 0.077 + 5% AgSbTe2,1.4079015
+"Solution, crystal growth or other",18,13,inside,0.55597484,1.0834342,1.2806357,0.19720149,0.044986486,0.017779946,Bi 0.03 + Zn 0.077 + 5% AgSbTe2,1.4155521

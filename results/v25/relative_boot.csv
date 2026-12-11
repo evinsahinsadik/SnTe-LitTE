@@ -1,0 +1,139 @@
+dataset,scheme,model,metric,lo,hi,P_better
+SnTe800,paper,Within-paper differences (REL),acc,-0.057020674550115044,0.032163212433867584,0.366
+SnTe800,paper,Within-paper differences (REL),rho,-0.08507964705944823,0.09078146442059339,0.565
+SnTe800,paper,Within-paper differences (REL),top,-0.10859382924767542,0.08564128954255368,0.338
+SnTe800,paper,Within-paper differences (REL),k1,-0.00981002140875659,0.003947280319683032,0.73
+SnTe800,paper,Within-paper differences (REL),R2,-0.0840277660463398,0.2649515867584401,0.791
+SnTe800,paper,"Absolute + relative, $\lambda = 1$",acc,-0.028910319838891307,0.024288635233079676,0.544
+SnTe800,paper,"Absolute + relative, $\lambda = 1$",rho,-0.03638080277916912,0.05705476993634762,0.68
+SnTe800,paper,"Absolute + relative, $\lambda = 1$",top,-0.07924454422052836,0.055271897696939604,0.363
+SnTe800,paper,"Absolute + relative, $\lambda = 1$",k1,-0.005680947346313506,0.001296030130191667,0.909
+SnTe800,paper,"Absolute + relative, $\lambda = 1$",R2,-0.002467244415218615,0.18448628948429235,0.969
+SnTe800,paper,"Absolute + relative, $\lambda = 4$",acc,-0.03785608097333204,0.02947654165468725,0.481
+SnTe800,paper,"Absolute + relative, $\lambda = 4$",rho,-0.06825341173958988,0.08293101694049193,0.617
+SnTe800,paper,"Absolute + relative, $\lambda = 4$",top,-0.08378295080969196,0.05214790610829552,0.266
+SnTe800,paper,"Absolute + relative, $\lambda = 4$",k1,-0.009413642476603541,0.0011891908841273782,0.927
+SnTe800,paper,"Absolute + relative, $\lambda = 4$",R2,-0.3236588928986013,-0.01537440541392425,0.013
+SnTe800,paper,Pairwise ranking (RANK),acc,-0.042337067719423416,0.05687915868701375,0.63
+SnTe800,paper,Pairwise ranking (RANK),rho,-0.10188510425723103,0.15235967527621525,0.702
+SnTe800,paper,Pairwise ranking (RANK),top,-0.1253683308335119,0.11405185758513932,0.517
+SnTe800,paper,Mixed-effects boosting (MEGB),acc,-0.02924085573215824,0.03027451323819856,0.564
+SnTe800,paper,Mixed-effects boosting (MEGB),rho,-0.06235010386497985,0.06040687151370659,0.58
+SnTe800,paper,Mixed-effects boosting (MEGB),top,-0.09428706199460918,0.08452202577165117,0.497
+SnTe800,paper,Mixed-effects boosting (MEGB),k1,-0.005575725663563553,0.0020870888229100343,0.75
+SnTe800,paper,Mixed-effects boosting (MEGB),R2,-0.14517706095794586,0.11711525669564778,0.366
+SnTe800,laboratory,Within-paper differences (REL),acc,-0.04736848268283347,0.03541077801607757,0.409
+SnTe800,laboratory,Within-paper differences (REL),rho,-0.09162412913248108,0.0926320381393023,0.553
+SnTe800,laboratory,Within-paper differences (REL),top,-0.10870411756738455,0.048037839369429694,0.224
+SnTe800,laboratory,Within-paper differences (REL),k1,-0.00626853548188017,0.005710358317595352,0.588
+SnTe800,laboratory,Within-paper differences (REL),R2,-0.10232442233886081,0.3140465292883076,0.877
+SnTe800,laboratory,"Absolute + relative, $\lambda = 1$",acc,-0.0254786198508661,0.027467677274224833,0.478
+SnTe800,laboratory,"Absolute + relative, $\lambda = 1$",rho,-0.04317492026624805,0.06391921295538124,0.517
+SnTe800,laboratory,"Absolute + relative, $\lambda = 1$",top,-0.08049874904818885,0.03774096231528352,0.282
+SnTe800,laboratory,"Absolute + relative, $\lambda = 1$",k1,-0.003946476479779985,0.0016010183427183284,0.763
+SnTe800,laboratory,"Absolute + relative, $\lambda = 1$",R2,-0.009642140085280951,0.17749908133418543,0.948
+SnTe800,laboratory,"Absolute + relative, $\lambda = 4$",acc,-0.03512226628982336,0.023042996744445463,0.415
+SnTe800,laboratory,"Absolute + relative, $\lambda = 4$",rho,-0.058141472293973775,0.07595102166571706,0.604
+SnTe800,laboratory,"Absolute + relative, $\lambda = 4$",top,-0.08695978587282935,0.05093966689197911,0.251
+SnTe800,laboratory,"Absolute + relative, $\lambda = 4$",k1,-0.006787673351108653,0.002015455226924647,0.848
+SnTe800,laboratory,"Absolute + relative, $\lambda = 4$",R2,-0.3512621272208719,0.006044842026509678,0.033
+SnTe800,laboratory,Pairwise ranking (RANK),acc,-0.023978465754873977,0.06337090049569398,0.796
+SnTe800,laboratory,Pairwise ranking (RANK),rho,-0.051296523652222245,0.15169383160175612,0.807
+SnTe800,laboratory,Pairwise ranking (RANK),top,-0.07861723553105786,0.09527426992896605,0.56
+SnTe800,laboratory,Mixed-effects boosting (MEGB),acc,-0.023788337111643094,0.030430771223292154,0.649
+SnTe800,laboratory,Mixed-effects boosting (MEGB),rho,-0.04469724450507916,0.07364911868177536,0.653
+SnTe800,laboratory,Mixed-effects boosting (MEGB),top,-0.07478244216332157,0.10345572890788034,0.381
+SnTe800,laboratory,Mixed-effects boosting (MEGB),k1,-0.003962419248504069,0.0025213547340020063,0.635
+SnTe800,laboratory,Mixed-effects boosting (MEGB),R2,-0.1029047770888164,0.07591987727081345,0.352
+GeTe,paper,Within-paper differences (REL),acc,-0.05449116333053294,0.0657523270250823,0.524
+GeTe,paper,Within-paper differences (REL),rho,-0.11172303054946753,0.14623386240430566,0.625
+GeTe,paper,Within-paper differences (REL),top,-0.12558741657733669,0.11444360587764603,0.491
+GeTe,paper,Within-paper differences (REL),k1,-0.019397325688962578,0.015459323524549663,0.568
+GeTe,paper,Within-paper differences (REL),R2,-0.16384787734889966,0.23190535580763363,0.552
+GeTe,paper,"Absolute + relative, $\lambda = 1$",acc,-0.029558855349747327,0.03878664248804767,0.643
+GeTe,paper,"Absolute + relative, $\lambda = 1$",rho,-0.05494050821519508,0.09492264971681258,0.689
+GeTe,paper,"Absolute + relative, $\lambda = 1$",top,-0.07787865288667145,0.05583164812942364,0.331
+GeTe,paper,"Absolute + relative, $\lambda = 1$",k1,-0.011631119589645317,0.004688576030788249,0.766
+GeTe,paper,"Absolute + relative, $\lambda = 1$",R2,-0.006216113348443002,0.10464921214913232,0.95
+GeTe,paper,"Absolute + relative, $\lambda = 4$",acc,-0.04208094361817759,0.04804387267449554,0.599
+GeTe,paper,"Absolute + relative, $\lambda = 4$",rho,-0.06986918044750429,0.13951792028337615,0.761
+GeTe,paper,"Absolute + relative, $\lambda = 4$",top,-0.12173913043478263,0.08764078750170308,0.455
+GeTe,paper,"Absolute + relative, $\lambda = 4$",k1,-0.018502968725638162,0.009373050248583318,0.729
+GeTe,paper,"Absolute + relative, $\lambda = 4$",R2,-0.14690818415609846,0.10738514726012391,0.371
+GeTe,paper,Pairwise ranking (RANK),acc,-0.05306432370626084,0.06994492108895882,0.598
+GeTe,paper,Pairwise ranking (RANK),rho,-0.136439827082773,0.13645885158454268,0.536
+GeTe,paper,Pairwise ranking (RANK),top,-0.12291666666666665,0.1454711498547115,0.51
+GeTe,paper,Mixed-effects boosting (MEGB),acc,-0.03743329512852333,0.036856607569344536,0.493
+GeTe,paper,Mixed-effects boosting (MEGB),rho,-0.07825837106530453,0.10096926199226208,0.568
+GeTe,paper,Mixed-effects boosting (MEGB),top,-0.121749950816447,0.07054063949231142,0.44
+GeTe,paper,Mixed-effects boosting (MEGB),k1,-0.014352882809844873,0.0012571103033875543,0.949
+GeTe,paper,Mixed-effects boosting (MEGB),R2,-0.03140649705330589,0.11520561743508037,0.841
+PbTe,paper,Within-paper differences (REL),acc,-0.06421158470921853,0.039460664896365634,0.363
+PbTe,paper,Within-paper differences (REL),rho,-0.1750584192169505,0.0787783016986948,0.283
+PbTe,paper,Within-paper differences (REL),top,-0.09235800172373923,0.08553592421776088,0.37
+PbTe,paper,Within-paper differences (REL),k1,-0.010775510507942614,0.007390562532457052,0.579
+PbTe,paper,Within-paper differences (REL),R2,-0.23600051793185436,0.15125099642258188,0.231
+PbTe,paper,"Absolute + relative, $\lambda = 1$",acc,-0.030181524463523717,0.032668506399024695,0.603
+PbTe,paper,"Absolute + relative, $\lambda = 1$",rho,-0.058399385591882874,0.07907823175369237,0.639
+PbTe,paper,"Absolute + relative, $\lambda = 1$",top,-0.04952150733467994,0.07013350176115395,0.607
+PbTe,paper,"Absolute + relative, $\lambda = 1$",k1,-0.008030646172061146,0.0013005432641410085,0.906
+PbTe,paper,"Absolute + relative, $\lambda = 1$",R2,-0.11336336117394509,0.10368397503492477,0.728
+PbTe,paper,"Absolute + relative, $\lambda = 4$",acc,-0.042518452440023974,0.03986157774805769,0.493
+PbTe,paper,"Absolute + relative, $\lambda = 4$",rho,-0.09729515932728712,0.11176665109282233,0.533
+PbTe,paper,"Absolute + relative, $\lambda = 4$",top,-0.062276785714285715,0.07987539936102235,0.534
+PbTe,paper,"Absolute + relative, $\lambda = 4$",k1,-0.009621799148409216,0.003467564790574999,0.806
+PbTe,paper,"Absolute + relative, $\lambda = 4$",R2,-0.21354743711315624,0.0818793483831926,0.215
+PbTe,paper,Pairwise ranking (RANK),acc,-0.06839709984257689,0.056681010427373585,0.419
+PbTe,paper,Pairwise ranking (RANK),rho,-0.19267205508827104,0.10189478067667687,0.339
+PbTe,paper,Pairwise ranking (RANK),top,-0.0936332719552065,0.10204827545053106,0.488
+PbTe,paper,Mixed-effects boosting (MEGB),acc,-0.025690840256756466,0.043810352885561066,0.719
+PbTe,paper,Mixed-effects boosting (MEGB),rho,-0.08558204783693876,0.09320475801980078,0.598
+PbTe,paper,Mixed-effects boosting (MEGB),top,-0.04896402184388048,0.08224362732325861,0.7
+PbTe,paper,Mixed-effects boosting (MEGB),k1,-0.010192238604988073,0.0022746717567421167,0.912
+PbTe,paper,Mixed-effects boosting (MEGB),R2,-0.10551074845911579,0.09046029389332369,0.549
+Bi2Te3,paper,Within-paper differences (REL),acc,-0.07162250475966335,0.041700774510427106,0.339
+Bi2Te3,paper,Within-paper differences (REL),rho,-0.16634629797204276,0.06494665600428294,0.185
+Bi2Te3,paper,Within-paper differences (REL),top,-0.10763888888888887,0.04458817606759033,0.189
+Bi2Te3,paper,Within-paper differences (REL),k1,-0.010013609246256001,0.00840747225721849,0.527
+Bi2Te3,paper,Within-paper differences (REL),R2,-0.5956104991066683,-0.25931525142812367,0.0
+Bi2Te3,paper,"Absolute + relative, $\lambda = 1$",acc,-0.05049193194371711,0.02970298358307695,0.3
+Bi2Te3,paper,"Absolute + relative, $\lambda = 1$",rho,-0.11582413727001012,0.05337256603482391,0.259
+Bi2Te3,paper,"Absolute + relative, $\lambda = 1$",top,-0.08665220872814626,0.04698780155994922,0.269
+Bi2Te3,paper,"Absolute + relative, $\lambda = 1$",k1,-0.008612726969110533,0.0019758010071090526,0.885
+Bi2Te3,paper,"Absolute + relative, $\lambda = 1$",R2,-0.03009758036122879,0.031574052963755324,0.523
+Bi2Te3,paper,"Absolute + relative, $\lambda = 4$",acc,-0.04917631978385082,0.04092244299045983,0.4
+Bi2Te3,paper,"Absolute + relative, $\lambda = 4$",rho,-0.12280793111483557,0.0716616724788209,0.271
+Bi2Te3,paper,"Absolute + relative, $\lambda = 4$",top,-0.0966789956566908,0.05015730160335276,0.226
+Bi2Te3,paper,"Absolute + relative, $\lambda = 4$",k1,-0.01171628000975446,0.0033405302588570547,0.833
+Bi2Te3,paper,"Absolute + relative, $\lambda = 4$",R2,-0.11349781707051049,0.0022399632035307935,0.03
+Bi2Te3,paper,Pairwise ranking (RANK),acc,-0.06301275414855065,0.0602304794620985,0.462
+Bi2Te3,paper,Pairwise ranking (RANK),rho,-0.1600788801871845,0.1079818130011168,0.238
+Bi2Te3,paper,Pairwise ranking (RANK),top,-0.11724738675958185,0.03896740514387574,0.204
+Bi2Te3,paper,Mixed-effects boosting (MEGB),acc,-0.05089685076805518,0.03348995707472008,0.374
+Bi2Te3,paper,Mixed-effects boosting (MEGB),rho,-0.10802509115894782,0.07858128805905133,0.441
+Bi2Te3,paper,Mixed-effects boosting (MEGB),top,-0.07492219707380163,0.07016952778223431,0.48
+Bi2Te3,paper,Mixed-effects boosting (MEGB),k1,-0.012685550359769577,-0.000339235596991008,0.978
+Bi2Te3,paper,Mixed-effects boosting (MEGB),R2,-0.07065629322426473,0.02285866546564406,0.212
+CoSb3,paper,Within-paper differences (REL),acc,-0.04038555350117926,0.06140511046817828,0.66
+CoSb3,paper,Within-paper differences (REL),rho,-0.10738696696356792,0.13220578080362524,0.591
+CoSb3,paper,Within-paper differences (REL),top,-0.06763054226943277,0.09172628362769206,0.548
+CoSb3,paper,Within-paper differences (REL),k1,-0.01321441727168322,0.0008591466686235513,0.953
+CoSb3,paper,Within-paper differences (REL),R2,-0.39101748357620064,-0.22396002443508561,0.0
+CoSb3,paper,"Absolute + relative, $\lambda = 1$",acc,-0.01208831006344966,0.04062573294980085,0.823
+CoSb3,paper,"Absolute + relative, $\lambda = 1$",rho,-0.025655640894501126,0.0870187635729466,0.843
+CoSb3,paper,"Absolute + relative, $\lambda = 1$",top,-0.0536903084065661,0.056275304184337356,0.601
+CoSb3,paper,"Absolute + relative, $\lambda = 1$",k1,-0.007560199232160458,-0.001113344106608206,0.998
+CoSb3,paper,"Absolute + relative, $\lambda = 1$",R2,-0.016063667552381356,0.04170600380488282,0.754
+CoSb3,paper,"Absolute + relative, $\lambda = 4$",acc,-0.01815674102895394,0.04771285837320538,0.787
+CoSb3,paper,"Absolute + relative, $\lambda = 4$",rho,-0.042989477448972045,0.10723566072812528,0.757
+CoSb3,paper,"Absolute + relative, $\lambda = 4$",top,-0.06836351584387607,0.05732676506244346,0.455
+CoSb3,paper,"Absolute + relative, $\lambda = 4$",k1,-0.012001156006751177,-0.0025073653378182297,1.0
+CoSb3,paper,"Absolute + relative, $\lambda = 4$",R2,-0.08961761480096353,0.01780802595849266,0.062
+CoSb3,paper,Pairwise ranking (RANK),acc,-0.023913458052950747,0.06923828546894943,0.831
+CoSb3,paper,Pairwise ranking (RANK),rho,-0.08596086579396277,0.13947596988208968,0.69
+CoSb3,paper,Pairwise ranking (RANK),top,-0.044669953345555895,0.11356646114138229,0.783
+CoSb3,paper,Mixed-effects boosting (MEGB),acc,-0.0177537020357959,0.053212396527167166,0.825
+CoSb3,paper,Mixed-effects boosting (MEGB),rho,-0.05501162238564994,0.09205154541871828,0.625
+CoSb3,paper,Mixed-effects boosting (MEGB),top,-0.05532866426307677,0.0649091050232177,0.558
+CoSb3,paper,Mixed-effects boosting (MEGB),k1,-0.008735396518202683,-0.001157965704688957,0.999
+CoSb3,paper,Mixed-effects boosting (MEGB),R2,-0.03564695315962349,0.03577931760817687,0.453

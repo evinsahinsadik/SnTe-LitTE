@@ -1,0 +1,15 @@
+{
+ "dataset": "CoSb3",
+ "records": 3560,
+ "papers": 263,
+ "laboratories": 122,
+ "doped_share": 0.9168539325842696,
+ "validB_share": 1.0,
+ "p_type_share": 0.2410112359550562,
+ "T": [
+  300,
+  400,
+  500,
+  600
+ ]
+}

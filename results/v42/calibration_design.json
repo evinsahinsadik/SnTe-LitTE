@@ -1,0 +1,16 @@
+{
+ "2": {
+  "papers": 60,
+  "mean_rel_reduction_random": 0.129,
+  "mean_rel_reduction_design": 0.09,
+  "pooled_reduction_random": 0.204,
+  "pooled_reduction_design": 0.175
+ },
+ "3": {
+  "papers": 60,
+  "mean_rel_reduction_random": 0.183,
+  "mean_rel_reduction_design": 0.207,
+  "pooled_reduction_random": 0.253,
+  "pooled_reduction_design": 0.268
+ }
+}

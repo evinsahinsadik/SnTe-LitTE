@@ -1,0 +1,7 @@
+scheme,model,R2_withinT,pair_acc,rho_wp,rho_pos,top1,dev_MAE,k1_MAE
+paper,ABSREL lam=1,0.396,0.445,0.061,0.472,0.245,0.098,0.164
+paper,ABSREL lam=4,0.343,0.451,0.061,0.471,0.24,0.097,0.163
+paper,M0 direct,0.394,0.456,0.09,0.488,0.264,0.099,0.167
+paper,MEGB mixed effects,0.377,0.45,0.081,0.485,0.265,0.096,0.161
+paper,RANK pairwise,,0.453,0.051,0.481,0.233,,
+paper,REL only,0.001,0.443,0.038,0.464,0.231,0.099,0.166

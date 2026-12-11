@@ -1,0 +1,19 @@
+{
+ "dtypes": {
+  "host": "object",
+  "SID": "object",
+  "sample_id": "object",
+  "T": "int64",
+  "formula": "object",
+  "S": "float64",
+  "sigma": "float64",
+  "kappa": "float64",
+  "ZT": "float64",
+  "kind": "object",
+  "anomalous": "bool",
+  "logsig": "float64",
+  "in_starry": "bool",
+  "src": "object"
+ },
+ "none_cols": []
+}

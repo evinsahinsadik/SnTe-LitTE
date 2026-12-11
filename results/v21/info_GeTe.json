@@ -1,0 +1,15 @@
+{
+ "dataset": "GeTe",
+ "records": 1813,
+ "papers": 97,
+ "laboratories": 40,
+ "doped_share": 0.8858246001103144,
+ "validB_share": 0.9928295642581357,
+ "p_type_share": 1.0,
+ "T": [
+  300,
+  400,
+  500,
+  600
+ ]
+}

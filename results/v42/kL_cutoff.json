@@ -1,0 +1,50 @@
+{
+ "600": {
+  "records": 728,
+  "papers": 126,
+  "removed": 14,
+  "removed_share": 0.019230769230769232,
+  "removed_papers": 7,
+  "removed_share_top10": 0.0136986301369863,
+  "removed_ZT_median": 0.3597986298066378,
+  "kept_ZT_median": 0.30911261981760907,
+  "share_B109_kept": 0.015406162464985995,
+  "share_B109_if_all_removed_count": 0.034340659340659344
+ },
+ "800": {
+  "records": 514,
+  "papers": 87,
+  "removed": 14,
+  "removed_share": 0.027237354085603113,
+  "removed_papers": 7,
+  "removed_share_top10": 0.019230769230769232,
+  "removed_ZT_median": 0.5894053338451837,
+  "kept_ZT_median": 0.6990895010507425,
+  "share_B109_kept": 0.052,
+  "share_B109_if_all_removed_count": 0.07782101167315175
+ },
+ "850": {
+  "records": 256,
+  "papers": 43,
+  "removed": 13,
+  "removed_share": 0.05078125,
+  "removed_papers": 5,
+  "removed_share_top10": 0.0,
+  "removed_ZT_median": 0.7974827907329367,
+  "kept_ZT_median": 0.7857910405467767,
+  "share_B109_kept": 0.09053497942386832,
+  "share_B109_if_all_removed_count": 0.13671875
+ },
+ "900": {
+  "records": 51,
+  "papers": 10,
+  "removed": 0,
+  "removed_share": 0.0,
+  "removed_papers": 0,
+  "removed_share_top10": 0.0,
+  "removed_ZT_median": null,
+  "kept_ZT_median": 0.8614117701079042,
+  "share_B109_kept": 0.09803921568627451,
+  "share_B109_if_all_removed_count": 0.09803921568627451
+ }
+}

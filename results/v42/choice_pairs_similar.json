@@ -1,0 +1,162 @@
+{
+ "SnTe800": {
+  "choice_similar": {
+   "pairs": 658,
+   "papers": 24,
+   "model": 0.505,
+   "rule": 0.561,
+   "diff": -0.055,
+   "ci95": [
+    -0.158,
+    0.05
+   ],
+   "p_two": 0.301,
+   "rule_ties": 0.286,
+   "model_big": 0.469,
+   "rule_big": 0.59
+  },
+  "choice_other": {
+   "pairs": 1790,
+   "papers": 32,
+   "model": 0.689,
+   "rule": 0.774,
+   "diff": -0.084,
+   "ci95": [
+    -0.144,
+    -0.035
+   ],
+   "p_two": 0.0,
+   "rule_ties": 0.0,
+   "model_big": 0.805,
+   "rule_big": 0.893
+  }
+ },
+ "GeTe": {
+  "choice_similar": {
+   "pairs": 829,
+   "papers": 36,
+   "model": 0.699,
+   "rule": 0.634,
+   "diff": 0.065,
+   "ci95": [
+    -0.057,
+    0.153
+   ],
+   "p_two": 0.219,
+   "rule_ties": 0.168,
+   "model_big": 0.775,
+   "rule_big": 0.656
+  },
+  "choice_other": {
+   "pairs": 2089,
+   "papers": 34,
+   "model": 0.794,
+   "rule": 0.791,
+   "diff": 0.003,
+   "ci95": [
+    -0.134,
+    0.08
+   ],
+   "p_two": 0.943,
+   "rule_ties": 0.0,
+   "model_big": 0.833,
+   "rule_big": 0.842
+  }
+ },
+ "PbTe": {
+  "choice_similar": {
+   "pairs": 407,
+   "papers": 19,
+   "model": 0.622,
+   "rule": 0.645,
+   "diff": -0.023,
+   "ci95": [
+    -0.237,
+    0.217
+   ],
+   "p_two": 0.827,
+   "rule_ties": 0.091,
+   "model_big": 0.711,
+   "rule_big": 0.69
+  },
+  "choice_other": {
+   "pairs": 1583,
+   "papers": 38,
+   "model": 0.698,
+   "rule": 0.782,
+   "diff": -0.084,
+   "ci95": [
+    -0.168,
+    -0.01
+   ],
+   "p_two": 0.028,
+   "rule_ties": 0.0,
+   "model_big": 0.774,
+   "rule_big": 0.843
+  }
+ },
+ "Bi2Te3": {
+  "choice_similar": {
+   "pairs": 256,
+   "papers": 22,
+   "model": 0.541,
+   "rule": 0.512,
+   "diff": 0.029,
+   "ci95": [
+    -0.089,
+    0.164
+   ],
+   "p_two": 0.609,
+   "rule_ties": 0.25,
+   "model_big": 0.558,
+   "rule_big": 0.476
+  },
+  "choice_other": {
+   "pairs": 458,
+   "papers": 25,
+   "model": 0.539,
+   "rule": 0.513,
+   "diff": 0.026,
+   "ci95": [
+    -0.139,
+    0.194
+   ],
+   "p_two": 0.829,
+   "rule_ties": 0.0,
+   "model_big": 0.554,
+   "rule_big": 0.498
+  }
+ },
+ "CoSb3": {
+  "choice_similar": {
+   "pairs": 902,
+   "papers": 66,
+   "model": 0.593,
+   "rule": 0.524,
+   "diff": 0.069,
+   "ci95": [
+    -0.03,
+    0.167
+   ],
+   "p_two": 0.171,
+   "rule_ties": 0.204,
+   "model_big": 0.618,
+   "rule_big": 0.511
+  },
+  "choice_other": {
+   "pairs": 982,
+   "papers": 74,
+   "model": 0.702,
+   "rule": 0.71,
+   "diff": -0.008,
+   "ci95": [
+    -0.146,
+    0.132
+   ],
+   "p_two": 0.925,
+   "rule_ties": 0.0,
+   "model_big": 0.774,
+   "rule_big": 0.747
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "SnTe800": {
+  "papers_rank": 68,
+  "model_median_rho": 0.4980119205559974,
+  "rule_median_rho": 0.6635021945438986,
+  "model_pos": 0.8382352941176471,
+  "rule_pos": 0.8382352941176471,
+  "model_better": 13,
+  "rule_better": 39,
+  "wilcoxon_p": 0.0014354774063649854,
+  "pairs": 6830,
+  "pair_papers": 72,
+  "pair_model": 0.6513909224011714,
+  "pair_rule": 0.7038799414348462,
+  "pair_diff": -0.052489019033674866,
+  "pair_diff_ci95": [
+   -0.08168039712716525,
+   -0.024089432225825064
+  ],
+  "rule_ties": 0.05490483162518302
+ },
+ "GeTe": {
+  "papers_rank": 68,
+  "model_median_rho": 0.4865062298556019,
+  "rule_median_rho": 0.46110679774997887,
+  "model_pos": 0.6911764705882353,
+  "rule_pos": 0.6617647058823529,
+  "model_better": 31,
+  "rule_better": 27,
+  "wilcoxon_p": 0.4738881202703862,
+  "pairs": 5962,
+  "pair_papers": 85,
+  "pair_model": 0.697920161019792,
+  "pair_rule": 0.6676450855417645,
+  "pair_diff": 0.030275075478027547,
+  "pair_diff_ci95": [
+   -0.048180942690956685,
+   0.09049846756398956
+  ],
+  "rule_ties": 0.09510231465951023
+ },
+ "PbTe": {
+  "papers_rank": 92,
+  "model_median_rho": 0.21810180887499592,
+  "rule_median_rho": 0.24999999999999997,
+  "model_pos": 0.5760869565217391,
+  "rule_pos": 0.5652173913043478,
+  "model_better": 39,
+  "rule_better": 35,
+  "wilcoxon_p": 0.9035195187772915,
+  "pairs": 6170,
+  "pair_papers": 104,
+  "pair_model": 0.5679092382495948,
+  "pair_rule": 0.6169367909238249,
+  "pair_diff": -0.04902755267423009,
+  "pair_diff_ci95": [
+   -0.12806113978353534,
+   0.022593483300619378
+  ],
+  "rule_ties": 0.09773095623987034
+ },
+ "Bi2Te3": {
+  "papers_rank": 123,
+  "model_median_rho": 0.12976190476190472,
+  "rule_median_rho": -0.09285714285714286,
+  "model_pos": 0.5040650406504065,
+  "rule_pos": 0.4146341463414634,
+  "model_better": 52,
+  "rule_better": 44,
+  "wilcoxon_p": 0.025794765012765182,
+  "pairs": 3669,
+  "pair_papers": 145,
+  "pair_model": 0.5227582447533388,
+  "pair_rule": 0.5212591986917416,
+  "pair_diff": 0.0014990460615971202,
+  "pair_diff_ci95": [
+   -0.11638142281772162,
+   0.13133914207467087
+  ],
+  "rule_ties": 0.11038430089942763
+ },
+ "CoSb3": {
+  "papers_rank": 188,
+  "model_median_rho": 0.32908341231441907,
+  "rule_median_rho": 0.3416666666666667,
+  "model_pos": 0.6223404255319149,
+  "rule_pos": 0.5425531914893617,
+  "model_better": 78,
+  "rule_better": 63,
+  "wilcoxon_p": 0.3272562555458879,
+  "pairs": 7210,
+  "pair_papers": 213,
+  "pair_model": 0.6220527045769764,
+  "pair_rule": 0.5507628294036061,
+  "pair_diff": 0.07128987517337027,
+  "pair_diff_ci95": [
+   0.004032914081412312,
+   0.14125026595420864
+  ],
+  "rule_ties": 0.17614424410540916
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "SnTe": {
+  "cut": 2020,
+  "test_rows": 353,
+  "test_papers": 15,
+  "train_papers": 82
+ },
+ "GeTe": {
+  "cut": 2020,
+  "test_rows": 386,
+  "test_papers": 17,
+  "train_papers": 92
+ },
+ "PbTe": {
+  "cut": 2017,
+  "test_rows": 661,
+  "test_papers": 29,
+  "train_papers": 146
+ },
+ "Bi2Te3": {
+  "cut": 2018,
+  "test_rows": 1332,
+  "test_papers": 115,
+  "train_papers": 351
+ },
+ "CoSb3": {
+  "cut": 2014,
+  "test_rows": 1025,
+  "test_papers": 69,
+  "train_papers": 256
+ }
+}
