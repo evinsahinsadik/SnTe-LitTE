@@ -5,6 +5,7 @@ PbTe, Bi2Te3 and CoSb3 datasets (paper and laboratory folds; s34), and the exten
 assignment 0 is also used for the cross-fitted coverage and by s56; calibration folds of s24c section 4).
 Run from the workspace root after make_workspace.py; writes into splits/ of the working directory."""
 import os, re, numpy as np, pandas as pd
+import sys as _s; _s.path.insert(0, 'paper/code'); from r_paper_order import arch, train_papers
 OUT = "splits/"; os.makedirs(OUT, exist_ok=True)
 src = open("paper/code/s34_physics_general.py").read(); src = src[:src.index("def run(")]
 ns = {}; exec(compile(src, "s34_setup", "exec"), ns); load, folds_by, AU = ns["load"], ns["folds_by"], ns["AU"]
@@ -37,7 +38,7 @@ for fam, tag in [("SnTe800", "snte_core_300_800K"), ("SnTe", "snte_300_600K"), (
         for rep in range(20): E[f"element_fold_rep{rep}"] = np.random.default_rng(rep).permutation(len(ue)) % 5
         E.to_csv(OUT + f"{tag}_element_folds_20reps.csv", index=False); n_files += 2
 # extended data: paper folds of s26c (sorted papers) and calibration folds of s24c section 4 (papers in order of appearance)
-A = pd.read_pickle("paper/results/v16/snte_300_900_corrected.pkl").reset_index(drop=True); pid = A.SID.unique(); us = np.array(sorted(pid))
+A = pd.read_pickle("paper/results/v16/snte_300_900_corrected.pkl").reset_index(drop=True); pid = arch(A.SID.unique()); us = np.array(sorted(pid))
 X = pd.DataFrame({"SID": us})
 for rep in range(5): X[f"paper_fold_rep{rep}"] = X.SID.map(dict(zip(us, np.random.default_rng(rep).permutation(len(us)) % 5)))
 for rep in range(3): X[f"calibration_fold_rep{rep}"] = X.SID.map(dict(zip(pid, np.random.default_rng(rep).permutation(len(pid)) % 5)))

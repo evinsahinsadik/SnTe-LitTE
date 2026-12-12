@@ -1,6 +1,7 @@
 """Extended data (300-900 K): corrected dataset, candidate search at 900 K (repeated at 873 K for Table 4 by s56), Box-Behnken
 response surfaces on the model (Eq 1, Fig. 5), paper-grouped residual quantiles at 850-900 K for the calibrated intervals."""
 import re, os, json, numpy as np, pandas as pd, xgboost as xgb, warnings; warnings.filterwarnings("ignore")
+import sys as _s; _s.path.insert(0, 'paper/code'); from r_paper_order import arch, train_papers, ghost_elements
 from pymatgen.core import Composition
 from itertools import combinations, product
 O = "paper/results/v16/"; os.makedirs(O, exist_ok=True)
@@ -52,12 +53,12 @@ stats = dict(records_before=n0, papers_before=p0, records=len(A), papers=A.SID.n
              records_13043_restored=int((A.SID == "13043").sum()), papers_900K=int(A[A["T"] >= 873].SID.nunique()))
 print(stats); print(A[A.SID == "13043"][["comp", "ph_frac", "ph_class"]].drop_duplicates().tail(5).to_string())
 CL = ["Cu", "Ag", "M2+", "M3+", "other"]
-ELS = sorted({e for f in A.comp for e in fr(f)}); Tv = A["T"].values; isrev = (A.src == "review").values
+ELS = sorted({e for f in A.comp for e in fr(f)} | ghost_elements(A)); Tv = A["T"].values; isrev = (A.src == "review").values
 XE = np.array([[fr(f).get(e, 0) for e in ELS] for f in A.comp])
 X3 = np.c_[XE, Tv, isrev, A.ph_frac.values, np.array([(A.ph_class == c).values for c in CL]).T.astype(float)]
 Y = {"ZT": A.ZT.values, "S": A.S.values, "logsig": np.log10(A.sigma.clip(lower=1e-3)).values, "kappa": A.kappa.values}
 mk = lambda s: xgb.XGBRegressor(n_estimators=400, max_depth=4, learning_rate=0.04, subsample=0.8, colsample_bytree=0.8, min_child_weight=2, reg_lambda=2.0, tree_method="hist", n_jobs=-1, random_state=s)
-pid = A.SID.unique(); hasph = (A.ph_class != "none").values
+pid = arch(A.SID.unique()); hasph = (A.ph_class != "none").values
 def boot(B, targets=("ZT",), seed0=100):
     out = []
     for b in range(B):

@@ -22,7 +22,8 @@ backtest and a literature-supported design with frozen predictions.
 | `code/preparation/` | Scripts that built `data/` and the stored intermediate results from the raw databases (documentation; not needed to rerun the steps) |
 | `code/make_workspace.py` | Builds a working directory from this package |
 | `results/` | Stored inputs and outputs of the steps, in the stage folders the scripts use (`v9`–`v42`); `*.pkl.csv.gz` and `*.pkl.npz` are restored to pickles and `*.bundle.npz` is unpacked by `make_workspace.py` |
-| `predictions_table4_2026-12-11/` | **Frozen predictions tested in the manuscript** (Table 4 candidate set; SHA-256 `75ecaa30…`) |
+| `predictions_table4_v1.1.0/` | **Frozen predictions tested in the manuscript** (matched validation pair and Table 4 candidate set; SHA-256 `a282aefd…`) |
+| `CHANGELOG.md` | Changes between releases |
 
 Units: S in µV K⁻¹, σ in S cm⁻¹, κ in W m⁻¹ K⁻¹, T in K, µw in cm² V⁻¹ s⁻¹.
 
@@ -49,7 +50,8 @@ raw Starrydata2, ESTM and teMatDb files; their stored outputs are included (see 
 
 ## Corrections of the source data
 
-Three labelling errors were corrected; every stored result includes the corrections (Supporting Information, Section S1).
+Three labelling errors were corrected, and the composite compositions of the review peak points follow the formula-unit convention
+used for all other records (release 1.1.0); every stored result includes these corrections (Supporting Information, Section S1).
 
 * Starrydata2 paper ID 51254 (doi:10.1039/d3ee02482b, (SnTe)0.92(MnCd1−yGeyTe2)0.08): Ge was entered as Gd. The extended tables
   carry the corrected composition; the analysis scripts correct the element fractions when they load the core tables, and
@@ -59,6 +61,11 @@ Three labelling errors were corrected; every stored result includes the correcti
   `s17_quality_factor.py`). These samples are not in the core tables, because their Starrydata2 formula has no Magpie features.
 * Digitized paper doi:10.1021/acssuschemeng.3c00929: the Y-doped samples contain 5 mol% Cu2Te, which is encoded as a Cu2Te
   second phase rather than as Cu doping (same scripts).
+* Review peak points with an added phase (for example "Sn0.87Mn0.08Sb0.08Te-5% AgSbTe2"): the phase is mixed in formula units
+  (0.95 formula units of the matrix and 0.05 of AgSbTe2), a phase given in wt% is first converted to mol% with the formula weights,
+  and carbon nanotubes and graphene count as carbon (`code/preparation/review_comp.py`, `s12b_review_formula_units.py`). The
+  composition rule is applied after this conversion; it excludes two review records (Sn1.03Te with 5% MnSb2Se4 and
+  Sn0.95Bi0.05Te with 5 wt% graphene), so the extended set holds 4,159 records from 192 papers.
 
 Two problems of the source data remain in the tables and are left unchanged: the Seebeck values of Starrydata2 paper ID 107
 (about 2 µV K⁻¹, probably a mislabelled conductivity curve; this paper has no σ curve, so its records never enter an

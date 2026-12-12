@@ -1,7 +1,7 @@
 {
  "title": "SnTe-LitTE: data, code and frozen predictions for 'Which Design Rules Transfer Across Laboratories in SnTe Thermoelectrics? A Physics-Guided Machine-Learning Analysis of Published Data'",
  "upload_type": "dataset",
- "description": "Processed literature data for doped SnTe (Starrydata2, teMatDb, 27 papers digitized by the authors, review peak points; ESTM-derived rows are used in the study but not redistributed) and four other thermoelectric families, fold maps of the grouped validations (paper, laboratory, shared-author, main-dopant and element folds), analysis code with a script that rebuilds the working directory, result tables (validation, physics route, Shapley error decomposition, baselines without ML, retrospective temporal backtest) and time-stamped frozen predictions for the Table 4 candidate set (SHA-256 75ecaa3083fad3e97e009befb00bf4c82cdaf57d14b29bf78b01ee2387cecf38).",
+ "description": "Processed literature data for doped SnTe (Starrydata2, teMatDb, 27 papers digitized by the authors, review peak points; ESTM-derived rows are used in the study but not redistributed) and four other thermoelectric families, fold maps of the grouped validations (paper, laboratory, shared-author, main-dopant and element folds), analysis code with a script that rebuilds the working directory, result tables (validation, physics route, Shapley error decomposition, baselines without ML, retrospective temporal backtest) and time-stamped frozen predictions for the matched validation pair and the Table 4 candidate set (SHA-256 a282aefd5f578c4499364a58c4dc6aa267fabcd5c8d1fd3942b1a9cbad224365).",
  "creators": [
   {
    "name": "Başar Boz, Reyhan",
@@ -28,5 +28,5 @@
  ],
  "license": "cc-by-4.0",
  "access_right": "open",
- "version": "1.0.0"
+ "version": "1.1.0"
 }

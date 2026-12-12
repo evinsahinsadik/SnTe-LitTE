@@ -1,11 +1,12 @@
 """R1. Element-only models on the extended 300-900 K data; interval calibration under paper-grouped CV; candidates ranked by number of
 dopant elements (1-5) at 873 K with S, sigma, kappa, ZT, calibrated intervals, single-band quantities, reliability and feasibility flags."""
 import itertools
+import sys as _s; _s.path.insert(0, 'paper/code'); from r_paper_order import arch, train_papers
 from r0_common import *
 A = load(); ELS = elements(A); X = X_of(A.comp, A["T"], A.rev, ELS); Y = {t: A[t].values for t in TARGETS}; sids = A.SID.values
 print("records", len(A), "papers", A.SID.nunique(), "elements", len(ELS))
 # ---------------- 1. paper-grouped CV with bootstrap ensembles inside each fold (interval calibration)
-pid = pd.unique(sids); fold = pd.Series(np.random.default_rng(0).permutation(len(pid)) % 5, index=pid); g = A.SID.map(fold).values
+pid = arch(pd.unique(sids), "r0"); fold = pd.Series(np.random.default_rng(0).permutation(len(pid)) % 5, index=pid); g = A.SID.map(fold).values
 CV = {t: np.zeros((len(A), 3)) for t in TARGETS}
 for k in range(5):
     tr, te = g != k, g == k

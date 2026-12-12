@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Data and checksummed files are stored and checked out byte for byte (no line-ending conversion),
+# so that the SHA-256 of the frozen predictions also matches in a Windows checkout.
+*.csv -text
+*.json -text
+predictions_table4_v1.1.0/** -text

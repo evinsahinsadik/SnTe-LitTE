@@ -12,7 +12,7 @@ authors:
   - family-names: "Aydemir"
     given-names: "Umut"
     affiliation: "Koç University"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-11"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/evinsahinsadik/SnTe-LitTE"

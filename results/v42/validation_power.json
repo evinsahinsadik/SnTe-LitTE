@@ -1,27 +1,53 @@
 {
  "candidates": 7,
  "gain_range": [
-  0.26,
-  0.33
+  0.29,
+  0.4
  ],
- "mean_gain": 0.291,
+ "mean_gain": 0.338,
  "power_per_candidate": [
-  0.26,
-  0.33
+  0.29,
+  0.44
  ],
- "power_mean_gain": 0.899,
+ "power_mean_gain": 0.953,
  "coverage_ge9_of14": {
   "0.8": 0.956,
+  "0.75": 0.888,
   "0.5": 0.212,
-  "0.38": 0.042
+  "0.37": 0.035
  },
  "coverage_ge12_of14_at_0p8": 0.448,
- "order_positive_without_phase": 0.716,
- "order_positive_with_phase": 0.716,
- "both_positive": 0.516,
+ "matched_pair": {
+  "host": "Mn0.1+Sb0.089",
+  "typical": 1.081,
+  "with_phase": 1.355,
+  "gain": 0.274,
+  "power_by_batches": {
+   "1": 0.277,
+   "2": 0.438,
+   "3": 0.571,
+   "4": 0.677
+  }
+ },
+ "full_set": {
+  "pairs": 8,
+  "mean_gain": 0.33,
+  "power_mean_gain": 0.967,
+  "coverage_threshold_of16": 10,
+  "coverage_ge_threshold_of16": {
+   "0.8": 0.973,
+   "0.75": 0.92,
+   "0.5": 0.227,
+   "0.37": 0.034
+  },
+  "coverage_ge13_of16_at_0p8": 0.598
+ },
+ "order_positive_without_phase": 0.694,
+ "order_positive_with_phase": 0.696,
+ "both_positive": 0.487,
  "model_order_at_least_dopant_order": [
-  0.698,
-  0.696
+  0.703,
+  0.716
  ],
  "simulations": 20000,
  "seed": 71

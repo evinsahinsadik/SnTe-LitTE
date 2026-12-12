@@ -2,6 +2,7 @@
 features), errors by temperature and element, coverage of individual and same-paper-difference intervals (30 bootstrap models per fold),
 probability of ZT > 2, temperature-dependent and grouped SHAP, correlation of element fractions."""
 import json, numpy as np, pandas as pd, xgboost as xgb, warnings; warnings.filterwarnings("ignore")
+import sys as _s; _s.path.insert(0, 'paper/code'); from r_paper_order import arch, train_papers, ghost_elements
 from pymatgen.core import Composition
 from sklearn.metrics import r2_score
 from scipy.stats import spearmanr
@@ -11,7 +12,7 @@ FR = {}
 def fr(f):
     if f not in FR: FR[f] = {str(k): v for k, v in Composition(str(f)).fractional_composition.items()}
     return FR[f]
-CL = ["Cu", "Ag", "M2+", "M3+", "other"]; ELS = sorted({e for f in A.comp for e in fr(f)}); Tv = A["T"].values; rev = (A.src == "review").values
+CL = ["Cu", "Ag", "M2+", "M3+", "other"]; ELS = sorted({e for f in A.comp for e in fr(f)} | ghost_elements(A)); Tv = A["T"].values; rev = (A.src == "review").values
 XE = np.array([[fr(f).get(e, 0) for e in ELS] for f in A.comp]); PHF = np.c_[A.ph_frac.values, np.array([(A.ph_class == c).values for c in CL]).T.astype(float)]
 XV = {"extended (flag + phase)": np.c_[XE, Tv, rev, PHF], "no best-sample flag": np.c_[XE, Tv, PHF], "no second-phase features": np.c_[XE, Tv, rev], "element fractions + T only": np.c_[XE, Tv]}
 Y = {"ZT": A.ZT.values, "S": A.S.values, "logsig": np.log10(A.sigma.clip(lower=1e-3)).values, "kappa": A.kappa.values}
@@ -27,7 +28,7 @@ def met(y, p, m, Ts):
 dsets = A.ex.map(lambda d: set(d))
 def folds(kind, rep):
     if kind == "paper":
-        u = np.array(sorted(A.SID.unique())); mp = dict(zip(u, np.random.default_rng(rep).permutation(len(u)) % 5)); g = A.SID.map(mp).values; return [(g != k, g == k) for k in range(5)]
+        u = np.array(sorted(arch(A.SID.unique()))); mp = dict(zip(u, np.random.default_rng(rep).permutation(len(u)) % 5)); g = A.SID.map(mp).values; return [(g != k, g == k) for k in range(5)]
     u = np.array(sorted({e for s in dsets for e in s})); mp = dict(zip(u, np.random.default_rng(rep).permutation(len(u)) % 5)); out = []
     for k in range(5):
         hit = dsets.map(lambda s: any(mp[e] == k for e in s)).values; out.append((~hit, hit))
@@ -60,12 +61,18 @@ for e_ in sorted({e for s in dsets[hi] for e in s}):
     if A.SID[m].nunique() >= 2: er = P0[m] - y[m]; byE.append(dict(element=e_, records=int(m.sum()), papers=int(A.SID[m].nunique()), MAE=np.mean(np.abs(er)), bias=np.mean(er), within01=np.mean(np.abs(er) <= 0.1)))
 pd.DataFrame(byE).sort_values("MAE").to_csv(O + "error_by_element_800_900.csv", index=False); print(pd.DataFrame(byE).sort_values("MAE").round(3).to_string(index=False))
 # ---------------- coverage with 30 bootstrap models per fold (four properties), and coverage of same-paper differences (ZT)
-X = XV["extended (flag + phase)"]; pid = A.SID.unique(); g = A.SID.map(dict(zip(sorted(pid), np.random.default_rng(0).permutation(len(pid)) % 5))).values
+X = XV["extended (flag + phase)"]; pid = arch(A.SID.unique()); gmap = dict(zip(sorted(pid), np.random.default_rng(0).permutation(len(pid)) % 5)); g = A.SID.map(gmap).values
 mT = (Tv >= 850) & ev; COV = []; DIFF = []; RESrev = []
+def paper_boot(ind, sids, B=2000, seed=26):
+    """95% interval of a coverage by resampling whole papers"""
+    ind = np.asarray(ind, float); sids = np.asarray(sids); u = pd.unique(sids); grp = {p: ind[sids == p] for p in u}; rng = np.random.default_rng(seed); v = []
+    for _ in range(B):
+        bs = rng.choice(u, len(u), replace=True); v.append(np.concatenate([grp[p] for p in bs]).mean())
+    return float(np.quantile(v, .025)), float(np.quantile(v, .975))
 for t in ["ZT", "S", "logsig", "kappa"]:
     mean = np.full(len(A), np.nan); lo = np.full(len(A), np.nan); hi_ = np.full(len(A), np.nan); PP = {}
     for k in range(5):
-        te = g == k; trp = pd.unique(A.SID[~te]); sel = np.where(te & ((Tv >= 800)))[0]; Pk = []
+        te = g == k; trp = train_papers(pid, gmap, k); sel = np.where(te & ((Tv >= 800)))[0]; Pk = []
         for b in range(30):
             bs = np.random.default_rng(1000 + 30 * k + b).choice(trp, len(trp), replace=True); w = pd.Series(bs).value_counts()
             idx = np.where(A.SID.isin(w.index).values)[0]; sw = pd.Series(A.SID.values[idx]).map(w).values
@@ -75,8 +82,9 @@ for t in ["ZT", "S", "logsig", "kappa"]:
     yy = Y[t]; s = np.where(mT)[0]; res = yy - mean; raw = np.mean((yy[s] >= lo[s]) & (yy[s] <= hi_[s])); ins = []
     for k in range(5):
         tr = s[g[s] != k]; te_ = s[g[s] == k]; q10, q90 = np.quantile(res[tr], [.1, .9]); ins += list((res[te_] >= q10) & (res[te_] <= q90))
-    ins = np.array(ins); n = len(ins); cc = ins.mean(); se = np.sqrt(cc * (1 - cc) / n)
-    COV.append(dict(target=t, n=n, papers=int(A.SID[s].nunique()), raw_coverage=raw, calibrated_coverage=cc, cal_lo95=cc - 1.96 * se, cal_hi95=cc + 1.96 * se, q10=np.quantile(res[s], .1), q90=np.quantile(res[s], .9),
+    sids_ins = np.concatenate([A.SID.values[s[g[s] == k]] for k in range(5)])
+    ins = np.array(ins); n = len(ins); cc = ins.mean(); blo, bhi = paper_boot(ins, sids_ins)
+    COV.append(dict(target=t, n=n, papers=int(A.SID[s].nunique()), raw_coverage=raw, calibrated_coverage=cc, cal_lo95=blo, cal_hi95=bhi, q10=np.quantile(res[s], .1), q90=np.quantile(res[s], .9),
                     raw_halfwidth=np.median((hi_[s] - lo[s]) / 2), cal_halfwidth=(np.quantile(res[s], .9) - np.quantile(res[s], .1)) / 2))
     if t == "ZT":
         # same-paper differences at 800-900 K: doped minus the paper's pristine (both held out together)
@@ -93,12 +101,16 @@ for t in ["ZT", "S", "logsig", "kappa"]:
         sr = np.where(rev & (Tv >= 800) & np.isfinite(mean))[0]; RESrev = list(yy[sr] - mean[sr])
         json.dump(dict(typical_residuals_850_900=[float(v) for v in res[s]]), open(O + "typical_residuals.json", "w"))
 CV = pd.DataFrame(COV); CV.to_csv(O + "interval_coverage.csv", index=False); print(CV.round(3).to_string(index=False))
-DF = pd.DataFrame(DIFF); DF["res"] = DF.meas - DF["mean"]; ins = []
-gk = DF.SID.map(dict(zip(A.SID, g)))
-for k in range(5):
-    tr = DF[gk != k]; te_ = DF[gk == k]; q10, q90 = np.quantile(tr.res, [.1, .9]); ins += list((te_.res >= q10) & (te_.res <= q90))
-dcov = dict(pairs=len(DF), papers=int(DF.SID.nunique()), raw_coverage=float(((DF.meas >= DF.lo) & (DF.meas <= DF.hi)).mean()), calibrated_coverage=float(np.mean(ins)),
-            q10=float(DF.res.quantile(.1)), q90=float(DF.res.quantile(.9)), rho=float(spearmanr(DF.meas, DF["mean"])[0]), sign_agree=float((np.sign(DF.meas) == np.sign(DF["mean"])).mean()))
+DF = pd.DataFrame(DIFF); DF["res"] = DF.meas - DF["mean"]; DF["fold"] = DF.SID.map(dict(zip(A.SID, g))); DF.to_csv(O + "difference_pairs.csv", index=False)
+def dstats(D):
+    ins = np.zeros(len(D), bool)
+    for k in range(5):
+        tr = D.fold.values != k; te_ = D.fold.values == k; q10, q90 = np.quantile(D.res.values[tr], [.1, .9]); ins[te_] = (D.res.values[te_] >= q10) & (D.res.values[te_] <= q90)
+    blo, bhi = paper_boot(ins, D.SID.values)
+    return dict(pairs=len(D), papers=int(D.SID.nunique()), covered=int(ins.sum()), raw_coverage=float(((D.meas >= D.lo) & (D.meas <= D.hi)).mean()), calibrated_coverage=float(ins.mean()),
+                cal_lo95=blo, cal_hi95=bhi, q10=float(D.res.quantile(.1)), q90=float(D.res.quantile(.9)), rho=float(spearmanr(D.meas, D["mean"])[0]),
+                sign_agree=float((np.sign(D.meas) == np.sign(D["mean"])).mean()))
+dcov = dstats(DF[DF["T"] >= 850].reset_index(drop=True)); dcov["temperatures"] = "850-900 K"; dcov["pooled_800_900"] = dstats(DF)
 json.dump(dcov, open(O + "difference_coverage.json", "w"), indent=1); print("differences:", dcov)
 res_typ = (Y["ZT"] - mean)                           # last 'mean' is kappa; recompute ZT residuals below
 json.dump(dict(review_residuals=[float(v) for v in RESrev]), open(O + "review_residuals.json", "w"))

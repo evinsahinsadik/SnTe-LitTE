@@ -1,4 +1,4 @@
-"""Accounting of the extended set (SI Section S1): how its 4,160 records divide into the 2,641 core records, the 1,001 records of the
+"""Accounting of the extended set (SI Section S1): how its 4,159 records divide into the 2,641 core records, the 1,001 records of the
 independent test set and the remaining records (850-900 K, review peak points, and Starrydata2 records at 300-800 K outside the core set).
 The reasons for the last group (no reported ZT, or a formula without Magpie features) need the full Starrydata2 table built by
 preparation/0_build_starrydata_table.py; with the SnTe subset of the working directory they are skipped."""

@@ -18,7 +18,7 @@ data/model_inputs/extend_new_rows_noESTM.csv.gz) and estm_snte_300_900_corrected
 columns as in the corresponding *_noESTM tables). A single CSV file is accepted for the independent test set alone.
 The original row order is restored from the *_order.json key lists. Without ESTM rows, scripts that use the 39 independent
 papers (s35, s39, s43, s45) run on the remaining 30 papers, scripts that use the extended data (s24c-s30, s35, s44) run on
-3,930 of the 4,160 extended records, and neither reproduces the stored numbers exactly.
+3,929 of the 4,159 extended records, and neither reproduces the stored numbers exactly.
 """
 import os, sys, json, gzip, shutil, argparse
 import numpy as np, pandas as pd

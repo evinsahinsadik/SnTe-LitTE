@@ -4,21 +4,22 @@ sign agreement for negative/small differences, and sign agreement for doped-vs-d
 Tie rule as in s57_rank_baseline.py: a pair with identical predictions counts as half correct
 (24 of the 1,729 doped-vs-doped pairs; none of the 342 doped-minus-pristine pairs)."""
 import json, itertools, numpy as np, pandas as pd, xgboost as xgb, warnings; warnings.filterwarnings("ignore")
+import sys as _s; _s.path.insert(0, 'paper/code'); from r_paper_order import arch, train_papers, ghost_elements
 from pymatgen.core import Composition
 A = pd.read_pickle("paper/results/v16/snte_300_900_corrected.pkl").reset_index(drop=True)
 FR = {}
 def fr(f):
     if f not in FR: FR[f] = {str(k): v for k, v in Composition(str(f)).fractional_composition.items()}
     return FR[f]
-CL = ["Cu", "Ag", "M2+", "M3+", "other"]; ELS = sorted({e for f in A.comp for e in fr(f)}); Tv = A["T"].values; rev = (A.src == "review").values
+CL = ["Cu", "Ag", "M2+", "M3+", "other"]; ELS = sorted({e for f in A.comp for e in fr(f)} | ghost_elements(A)); Tv = A["T"].values; rev = (A.src == "review").values
 XE = np.array([[fr(f).get(e, 0) for e in ELS] for f in A.comp]); PHF = np.c_[A.ph_frac.values, np.array([(A.ph_class == c).values for c in CL]).T.astype(float)]
 X = np.c_[XE, Tv, rev, PHF]; y = A.ZT.values
 mk = lambda s: xgb.XGBRegressor(n_estimators=400, max_depth=4, learning_rate=0.04, subsample=0.8, colsample_bytree=0.8, min_child_weight=2, reg_lambda=2.0, tree_method="hist", n_jobs=-1, random_state=s)
 ev = (A.nd.values > 0) & ~rev
-pid = A.SID.unique(); g = A.SID.map(dict(zip(sorted(pid), np.random.default_rng(0).permutation(len(pid)) % 5))).values
+pid = arch(A.SID.unique()); gmap = dict(zip(sorted(pid), np.random.default_rng(0).permutation(len(pid)) % 5)); g = A.SID.map(gmap).values
 mT = (Tv >= 850) & ev; PP = {}
 for k in range(5):
-    te = g == k; trp = pd.unique(A.SID[~te]); sel = np.where(te & (Tv >= 800))[0]; Pk = []
+    te = g == k; trp = train_papers(pid, gmap, k); sel = np.where(te & (Tv >= 800))[0]; Pk = []
     for b in range(30):
         bs = np.random.default_rng(1000 + 30 * k + b).choice(trp, len(trp), replace=True); w = pd.Series(bs).value_counts()
         idx = np.where(A.SID.isin(w.index).values)[0]; sw = pd.Series(A.SID.values[idx]).map(w).values

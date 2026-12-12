@@ -25,16 +25,17 @@ M30 = boot(30)
 out = {}
 # (1)-(3)
 rows = []; TYP = {}; BEST = {}
-for r in T4.itertuples():
+VP = pd.DataFrame([dict(host="Mn0.1+Sb0.089", agcu_phase="AgSbTe2", agcu_frac=0.05)])          # matched validation pair (not ranked)
+for r in pd.concat([T4, VP[~VP.host.isin(T4.host)]], ignore_index=True).itertuples():
     cc = parse(r.host)
     for T in (850, 873, 900):
         t0 = pred(M30, [feat(cc, T, 0)])[:, 0]; tp = pred(M30, [feat(cc, T, 0, r.agcu_phase, r.agcu_frac)])[:, 0]; bp = pred(M30, [feat(cc, T, 1, r.agcu_phase, r.agcu_frac)])[:, 0]
-        if T == 873: TYP[r.host] = t0; BEST[r.host] = bp
+        if T == 873 and r.host in set(T4.host): TYP[r.host] = t0; BEST[r.host] = bp
         d = tp - t0
         rows.append(dict(host=r.host, T=T, phase=f"{r.agcu_phase} {100*r.agcu_frac:.0f}%", typical=t0.mean(), typical_phase=tp.mean(), typ_phase_cal10=tp.mean() + q10, typ_phase_cal90=tp.mean() + q90,
                          typ_phase_P2=P2(tp.mean(), rt), dZT=d.mean(), dZT_p10=np.quantile(d, .1), dZT_p90=np.quantile(d, .9), dZT_pos=float((d > 0).mean()), best=bp.mean()))
 R = pd.DataFrame(rows); R.to_csv(O + "table4_checks.csv", index=False)
-assert abs(R[(R["T"] == 873)].set_index("host").typical["Bi0.03+Zn0.077"] - 1.1727688) < 1e-4
+assert np.allclose(R[R["T"] == 873].set_index("host").typical.loc[T4.host].values, T4.typical.values, atol=1e-4)   # same models as s56
 hosts = list(T4.host)
 for name, D in (("typical", TYP), ("best", BEST)):
     MM = np.array([D[h] for h in hosts])                                        # hosts x models
@@ -44,12 +45,13 @@ for name, D in (("typical", TYP), ("best", BEST)):
                                first_beats_second=float((MM[a] > MM[b]).mean()), first_beats_third=float((MM[a] > MM[c]).mean()))
 from scipy.stats import spearmanr
 for col in ("typical", "best"):
-    w = R.pivot(index="host", columns="T", values=col)
+    w = R[R.host.isin(T4.host)].pivot(index="host", columns="T", values=col)
     out[f"rank_corr_{col}"] = {"850_vs_873": float(spearmanr(w[850], w[873])[0]), "900_vs_873": float(spearmanr(w[900], w[873])[0]),
                                "range_850_900": {h: [float(w.loc[h, 850]), float(w.loc[h, 873]), float(w.loc[h, 900])] for h in w.index}}
 # (4) Liu et al. 2022 and the AgSbTe2 records
 LIU = "R:10.1002/adfm.202209980"; AGS = ["R:10.1002/adfm.202209980", "R:10.1016/j.mtphys.2021.100505", "R:10.1021/acs.chemmater.2c03290"]
-fl = feat({"Mn": 0.08, "Sb": 0.08}, 873, 1, "AgSbTe2", 0.05); ctr = lambda f: feat({"Mn": 0.12, "Sb": 0.06}, 873, 0, "AgSbTe2", f) if f else feat({"Mn": 0.12, "Sb": 0.06}, 873, 0)
+LH = {"Sn": 0.87, "Mn": 0.08, "Sb": 0.08}                 # reported host of Liu et al., with its Sn excess
+fl = feat(LH, 873, 1, "AgSbTe2", 0.05); ctr = lambda f: feat({"Mn": 0.12, "Sb": 0.06}, 873, 0, "AgSbTe2", f) if f else feat({"Mn": 0.12, "Sb": 0.06}, 873, 0)
 def design_effect(M): return float((pred(M, [ctr(0.05)])[:, 0] - pred(M, [ctr(0)])[:, 0]).mean())
 liu_in = pred(M30, [fl])[:, 0].mean()
 res = dict(measured=1.80, with_record=float(liu_in), design_effect_all=design_effect(M30))
@@ -58,6 +60,12 @@ for drop in [[LIU], AGS[1:2], AGS[2:3], AGS]:
     res[f"drop_{k}"] = dict(liu_pred=float(pred(M, [fl])[:, 0].mean()), design_effect=design_effect(M))
 lp = res[f"drop_{LIU.split('/')[-1]}"]["liu_pred"]
 res["liu_heldout_cal80"] = [lp + float(np.quantile(rr, .1)), lp + float(np.quantile(rr, .9))]
+# matched host and composite of Liu et al. (their Figure 7a: about 1.4 without and 1.8 with 5 mol% AgSbTe2), Liu record held out
+MH = boot(30, drop=[LIU]); pair = {}
+for lab, rv_ in (("typical", 0), ("best_sample", 1)):
+    h_ = pred(MH, [feat(LH, 873, rv_)])[:, 0]; c_ = pred(MH, [feat(LH, 873, rv_, "AgSbTe2", 0.05)])[:, 0]; g_ = c_ - h_
+    pair[lab] = dict(host=float(h_.mean()), composite=float(c_.mean()), gain=float(g_.mean()), gain_p10=float(np.quantile(g_, .1)), gain_p90=float(np.quantile(g_, .9)), gain_pos=float((g_ > 0).mean()))
+res["liu_matched_pair_heldout"] = pair; res["liu_reported_fig7a"] = dict(host=1.4, composite=1.8, gain=0.4)
 out["liu_and_agsbte2"] = res
 # (5) Sn+Te fraction (whole composite, as in the inclusion rule)
 def snte(cc, ph=None, f=0.0):

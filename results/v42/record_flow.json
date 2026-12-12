@@ -1,9 +1,9 @@
 {
- "extended": 4160,
- "extended_papers": 193,
+ "extended": 4159,
+ "extended_papers": 192,
  "core": 2641,
  "independent": 1001,
- "remaining": 518,
+ "remaining": 517,
  "remaining_by_category": {
   "Starrydata2 records at 300-800 K of core papers": {
    "records": 100,
@@ -18,8 +18,8 @@
    "papers": 43
   },
   "review peak points": {
-   "records": 60,
-   "papers": 59
+   "records": 59,
+   "papers": 58
   }
  },
  "records_850_900_by_source": {

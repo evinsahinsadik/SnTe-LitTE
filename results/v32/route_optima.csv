@@ -1,6 +1,6 @@
 route,papers,papers_800_900,papers_Mn,papers_Sb,papers_Ag_phase,support,opt_Mn,opt_Sb,opt_AgSbTe2,opt_ZT,opt_q10,opt_q90,centre_ZT,surface_range
-Ball milling (MA or melting + BM),13,7,2,4,1,weak: <3 Mn papers; <2 Ag-class papers,0.1425,0.075,0.08750000000000001,1.3152575,1.1837044,1.4274287,1.275401,0.28378284
-Melting + SPS,30,23,6,12,2,supported,0.1425,0.075,0.08750000000000001,1.2949862,1.153083,1.4121459,1.2516576,0.2875718
-Melting + hot pressing,20,13,5,3,1,weak: <2 Ag-class papers,0.1425,0.075,0.08750000000000001,1.2864002,1.1751755,1.3913589,1.2454536,0.28056812
-"Melting, other consolidation",16,8,4,3,1,weak: <2 Ag-class papers,0.09,0.075,0.08750000000000001,1.2875695,1.1213595,1.3932533,1.2519386,0.29314274
-"Solution, crystal growth or other",18,13,2,4,0,weak: <3 Mn papers; no Ag-class paper (AgSbTe2 extrapolated),0.1425,0.075,0.08750000000000001,1.3215661,1.1877847,1.4265045,1.2806357,0.28097248
+Ball milling (MA or melting + BM),13,7,2,4,1,weak: <3 Mn papers; <2 Ag-class papers,0.1425,0.09,0.07500000000000001,1.3149459,1.1939209,1.4134974,1.288262,0.28735757
+Melting + SPS,30,23,6,12,2,supported,0.1425,0.09,0.07500000000000001,1.2938778,1.1736376,1.4044515,1.2647488,0.28610873
+Melting + hot pressing,20,13,5,3,1,weak: <2 Ag-class papers,0.1425,0.09,0.07500000000000001,1.2889465,1.1634278,1.3976127,1.2601465,0.2872162
+"Melting, other consolidation",16,8,4,3,1,weak: <2 Ag-class papers,0.09,0.09,0.07500000000000001,1.2905958,1.1347371,1.3858824,1.2671207,0.28588545
+"Solution, crystal growth or other",18,13,2,4,0,weak: <3 Mn papers; no Ag-class paper (AgSbTe2 extrapolated),0.1425,0.09,0.07500000000000001,1.3232869,1.1836812,1.4266164,1.2966245,0.28459275

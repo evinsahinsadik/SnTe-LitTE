@@ -2,6 +2,7 @@
 typical-laboratory predictions for the selected candidates at 300-600 K and 873 K (S, log10 sigma, kappa, ZT) with intervals calibrated on
 paper-grouped residuals at each temperature. The s24c setup is executed with its output folder redirected (no frozen file is touched)."""
 import json, re, hashlib, numpy as np, pandas as pd
+import sys as _s; _s.path.insert(0, 'paper/code'); from r_paper_order import arch, train_papers
 from itertools import combinations
 src = open("paper/code/s24c_extended.py").read().split("# ------------------------------------------------------------------ 2. candidate search")[0]
 src = src.replace('O = "paper/results/v16/"', 'O = "paper/results/v40/tmp_"')
@@ -38,7 +39,7 @@ hosts = RK.head(7).host.tolist(); print("hosts at 873 K:", hosts); print(RK.head
 rt = np.array(json.load(open("paper/results/v18/typical_residuals.json"))["typical_residuals_850_900"]); rr = np.array(json.load(open("paper/results/v18/review_residuals.json"))["review_residuals"])
 q10, q90 = np.quantile(rt, [.1, .9]); r10, r90 = np.quantile(rr, [.1, .9]); P2 = lambda m, res: float(np.mean(m + res > 2.0))
 pred = lambda Fs, t="ZT": np.array([m[t].predict(np.array(Fs)) for m in M30])
-SOL = {"Mn": 0.15, "Cd": 0.03, "Hg": 0.03}; PHA = [(ph, f) for ph in ["AgSbTe2", "AgBiTe2", "Cu2Te"] for f in [0.03, 0.05, 0.07, 0.10]]
+SOL = {"Mn": 0.15, "Zn": 0.01, "Cd": 0.03, "Hg": 0.03}; PHA = [(ph, f) for ph in ["AgSbTe2", "AgBiTe2", "Cu2Te"] for f in [0.03, 0.05, 0.07, 0.10]]
 rows = []
 for h in hosts:
     cc = parse(h); pt = pred([feat(cc, TD, 0)])[:, 0]; pa = pred([feat(cc, TD, 1, ph, f) for ph, f in PHA]); k = pa.mean(0).argmax()
@@ -49,12 +50,12 @@ T4 = pd.DataFrame(rows).sort_values("agcu", ascending=False); pr = pred([feat({}
 T4.to_csv(O + "table4_873K.csv", index=False); json.dump(dict(pristine_typical_873=float(pr), q10_typical=q10, q90_typical=q90, q10_best=r10, q90_best=r90), open(O + "table4_873K_meta.json", "w"), indent=1)
 pd.set_option("display.width", 250); print(T4.round(3).to_string(index=False)); print("pristine typical 873 K: %.3f" % pr)
 # ---------------- 3. paper-grouped residual quantiles per temperature (5 folds x 10 bootstrap models per fold, doped measured records)
-Tv = A["T"].values; ev = (A.nd.values > 0) & (A.src != "review").values; pid = np.array(sorted(A.SID.unique()))
-g = A.SID.map(dict(zip(pid, np.random.default_rng(0).permutation(len(pid)) % 5))).values
+Tv = A["T"].values; ev = (A.nd.values > 0) & (A.src != "review").values; PIDA = arch(A.SID.unique()); pid = np.array(sorted(PIDA))
+gmap = dict(zip(pid, np.random.default_rng(0).permutation(len(pid)) % 5)); g = A.SID.map(gmap).values
 TG = {300: Tv == 300, 400: Tv == 400, 500: Tv == 500, 600: Tv == 600, 873: (Tv >= 850)}
 RES = {t: {T: [] for T in TG} for t in ["ZT", "S", "logsig", "kappa"]}
 for k in range(5):
-    te = g == k; trp = pd.unique(A.SID[~te]); Pk = {t: [] for t in RES}
+    te = g == k; trp = train_papers(PIDA, gmap, k); Pk = {t: [] for t in RES}
     for b in range(10):
         bs = np.random.default_rng(5000 + 10 * k + b).choice(trp, len(trp), replace=True); w = pd.Series(bs).value_counts()
         idx = np.where(A.SID.isin(w.index).values)[0]; sw = pd.Series(A.SID.values[idx]).map(w).values
@@ -68,6 +69,8 @@ QT.to_csv(O + "residual_quantiles_by_T.csv", index=False); print(QT.round(3).to_
 # ---------------- 4. frozen typical-laboratory predictions for the Table 4 set (with and without its second phase) and pristine SnTe
 FR = []
 sets = [("SnTe", {}, None, 0.0)] + [(r.host, parse(r.host), None, 0.0) for r in T4.itertuples()] + [(r.host, parse(r.host), r.agcu_phase, r.agcu_frac) for r in T4.itertuples()]
+VP = "Mn0.1+Sb0.089"                                             # matched validation pair within the solubility limits (Sn0.811Mn0.100Sb0.089Te, 0 and 5 mol% AgSbTe2)
+if VP not in set(T4.host): sets += [(VP, parse(VP), None, 0.0), (VP, parse(VP), "AgSbTe2", 0.05)]
 for h, cc, ph, f in sets:
     for T in [300, 400, 500, 600, 873]:
         row = dict(host=h, second_phase=(f"{ph} {100 * f:.0f} mol%" if ph else "none"), T=T)
@@ -76,5 +79,4 @@ for h, cc, ph, f in sets:
             row[t] = m; row[t + "_cal10"] = m + q.q10; row[t + "_cal90"] = m + q.q90
         FR.append(row)
 FZ = pd.DataFrame(FR); FZ.to_csv(O + "frozen_predictions_table4_set.csv", index=False)
-open(O + "frozen_predictions_table4_set.sha256", "w").write(hashlib.sha256(open(O + "frozen_predictions_table4_set.csv", "rb").read()).hexdigest() + "  frozen_predictions_table4_set.csv\n")
 print(FZ[FZ["T"].isin([600, 873])][["host", "second_phase", "T", "ZT", "ZT_cal10", "ZT_cal90"]].round(3).to_string(index=False))

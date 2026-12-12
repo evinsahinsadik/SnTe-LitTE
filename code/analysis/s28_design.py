@@ -2,6 +2,7 @@
 response-surface sensitivity (Sb range, Bi instead of Sb, AgBiTe2, 800 K), support counts, and checks of the
 sub-additive pair interactions (pairs in >= 2 papers, smooth kernel model, measured same-paper interactions)."""
 import json, numpy as np, pandas as pd, xgboost as xgb, warnings; warnings.filterwarnings("ignore")
+import sys as _s; _s.path.insert(0, 'paper/code'); from r_paper_order import arch, train_papers, ghost_elements
 from pymatgen.core import Composition
 from itertools import product
 from sklearn.metrics import r2_score
@@ -32,7 +33,7 @@ RC = A.groupby("route").agg(papers=("SID", "nunique"), records=("ZT", "size")); 
 RC["papers_Mn"] = A[A.ex.map(lambda d: "Mn" in d)].groupby("route").SID.nunique(); RC["papers_Sb"] = A[A.ex.map(lambda d: "Sb" in d)].groupby("route").SID.nunique()
 RC["papers_Ag_phase"] = A[A.ph_class == "Ag"].groupby("route").SID.nunique(); RC = RC.fillna(0).astype(int); RC.to_csv(O + "route_counts.csv"); print(RC)
 # ---------------- 2. does the route feature help? paper-grouped CV on labelled papers, with and without route
-CL = ["Cu", "Ag", "M2+", "M3+", "other"]; ELS = sorted({e for f in A.comp for e in fr(f)}); Tv = A["T"].values; rev = (A.src == "review").values
+CL = ["Cu", "Ag", "M2+", "M3+", "other"]; ELS = sorted({e for f in A.comp for e in fr(f)} | ghost_elements(A)); Tv = A["T"].values; rev = (A.src == "review").values
 XE = np.array([[fr(f).get(e, 0) for e in ELS] for f in A.comp]); PH = np.c_[A.ph_frac.values, np.array([(A.ph_class == c).values for c in CL]).T.astype(float)]
 RT = sorted(A.route.unique()); XR = np.array([(A.route == r).values for r in RT]).T.astype(float)
 X3 = np.c_[XE, Tv, rev, PH]; X3R = np.c_[X3, XR]; y = A.ZT.values
@@ -49,7 +50,7 @@ for rep in range(5):
         out.append(dict(rep=rep, model=name, R2_perT=r2a, R2_perT_800_900=r2h, MAE=np.nanmean(np.abs(p[ev] - y[ev]))))
 RV_ = pd.DataFrame(out); RV_.to_csv(O + "route_feature_cv.csv", index=False); print(RV_.groupby("model")[["R2_perT", "R2_perT_800_900", "MAE"]].agg(["mean", "std"]).round(3))
 # ---------------- 3. route-specific predictions with the route feature (30 paper-bootstrap models on all data)
-pid = A.SID.unique(); M = []
+pid = arch(A.SID.unique()); M = []
 for b in range(30):
     bs = np.random.default_rng(300 + b).choice(pid, len(pid), replace=True); w = pd.Series(bs).value_counts()
     idx = np.where(A.SID.isin(w.index).values)[0]; sw = pd.Series(A.SID.values[idx]).map(w).values; M.append(mk(b).fit(X3R[idx], y[idx], sample_weight=sw))

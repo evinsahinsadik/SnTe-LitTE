@@ -2,6 +2,7 @@
 (no digitised records, no review points / no best-sample flag), source overlap and independence of the 39 test papers, distribution shift,
 digitisation-quality proxy. Run from the workspace root (see RUN_ORDER.md)."""
 import json, re, os, sys, numpy as np, pandas as pd, xgboost as xgb, warnings; warnings.filterwarnings("ignore")
+import sys as _s; _s.path.insert(0, 'paper/code'); from r_paper_order import arch, train_papers, ghost_elements
 from pymatgen.core import Composition
 from itertools import product
 from sklearn.metrics import r2_score
@@ -195,7 +196,7 @@ def decomp(A, T=600):
     Rr = pd.DataFrame(rows); return dict(samples=len(Rr), papers=Rr.SID.nunique(), ZT_ratio=Rr.ratio.median(), carrier=Rr.carrier.median(), quality=Rr.quality.median())
 CL = ["Cu", "Ag", "M2+", "M3+", "other"]
 def design(A, use_flag=True, use_phase=True, B=30):
-    ELS = sorted({e for f in A.comp for e in fr(f)}); rev = (A.src == "review").values.astype(float)
+    ELS = sorted({e for f in A.comp for e in fr(f)} | ghost_elements(A)); rev = (A.src == "review").values.astype(float)
     cols = [np.array([[fr(f).get(e, 0) for e in ELS] for f in A.comp]), A["T"].values[:, None]]
     if use_flag: cols.append(rev[:, None])
     if use_phase: cols += [A.ph_frac.values[:, None], np.array([(A.ph_class == c_).values for c_ in CL]).T.astype(float)]

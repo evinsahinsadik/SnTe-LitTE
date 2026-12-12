@@ -1,6 +1,7 @@
 """Planning analyses with the extended model of the manuscript (X3 features, typical laboratory, no second phase unless stated):
 ranking by number of dopant elements at 873 K, temperature curves, interval coverage, pair interactions."""
 import numpy as np, pandas as pd, json
+import sys as _s; _s.path.insert(0, 'paper/code'); from r_paper_order import arch, train_papers
 src = open("paper/code/s24c_extended.py").read().split("# ------------------------------------------------------------------ 2. candidate search")[0]
 exec(compile(src, "s24c_setup", "exec"))
 M30 = boot(30, targets=("ZT", "S", "logsig", "kappa"), seed0=300)
@@ -25,12 +26,12 @@ for k, g in top.groupby("k"):
 TC = pd.DataFrame(rows); avg = TC.groupby(["k", "comp"]).apply(lambda g: np.trapezoid(g.ZT, g["T"]) / (g["T"].max() - g["T"].min())).rename("ZT_avg").reset_index()
 TC.to_csv(O + "ndop_Tcurves.csv", index=False); avg.to_csv(O + "ndop_avgZT.csv", index=False); print(avg.round(3).to_string(index=False))
 # ---------------- 3. coverage of raw bootstrap and residual-calibrated intervals (paper-grouped 5-fold, 10 bootstrap models per fold, 850-900 K doped)
-mT = (Tv >= 850) & (A.nd.values > 0); g = A.SID.map(dict(zip(pid, np.random.default_rng(0).permutation(len(pid)) % 5))).values
+mT = (Tv >= 850) & (A.nd.values > 0); gmap = dict(zip(pid, np.random.default_rng(0).permutation(len(pid)) % 5)); g = A.SID.map(gmap).values
 COV = []
 for t in ["ZT", "S", "logsig", "kappa"]:
     mean = np.full(len(A), np.nan); lo = np.full(len(A), np.nan); hi = np.full(len(A), np.nan)
     for k in range(5):
-        te = g == k; trp = pd.unique(A.SID[~te]); Pk = []
+        te = g == k; trp = train_papers(pid, gmap, k); Pk = []
         for b in range(10):
             bs = np.random.default_rng(1000 + 10 * k + b).choice(trp, len(trp), replace=True); w = pd.Series(bs).value_counts()
             idx = np.where(A.SID.isin(w.index).values)[0]; sw = pd.Series(A.SID.values[idx]).map(w).values

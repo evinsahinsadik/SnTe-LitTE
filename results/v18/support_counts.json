@@ -16,21 +16,21 @@
  },
  "AgSb_codoped_papers": 13,
  "AgSb_codoped_papers_800": 8,
- "MnSb_papers": 7,
+ "MnSb_papers": 6,
  "MnSb_Sb_range": [
-  0.028571420000000004,
+  0.03,
   0.16
  ],
  "MnSb_Mn_range": [
-  0.014285720000000002,
+  0.055999999999999994,
   0.12
  ],
  "MnBi_papers": 9,
- "Mn_papers": 41,
- "Sb_papers": 46,
+ "Mn_papers": 40,
+ "Sb_papers": 45,
  "In_papers": 37,
  "Bi_papers": 38,
  "Cd_papers": 15,
- "Mn_papers_800": 28,
+ "Mn_papers_800": 27,
  "In_papers_800": 31
 }

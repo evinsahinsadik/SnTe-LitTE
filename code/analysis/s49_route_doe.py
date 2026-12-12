@@ -8,6 +8,7 @@ of the five route classes at 873 K (typical laboratory):
       when it has fewer than 5 papers at 800-900 K, fewer than 3 papers with Mn or with Sb, or fewer than 2 papers with an Ag-class phase.
 Run from the workspace root (see RUN_ORDER.md)."""
 import os, numpy as np, pandas as pd, xgboost as xgb, warnings; warnings.filterwarnings("ignore")
+import sys as _s; _s.path.insert(0, 'paper/code'); from r_paper_order import arch, train_papers, ghost_elements
 os.chdir(os.environ.get("SNTE_ROOT", os.getcwd()))
 from itertools import product
 from pymatgen.core import Composition
@@ -30,12 +31,12 @@ else:                                                             # package work
 RC = A.groupby("route").agg(papers=("SID", "nunique"), records=("ZT", "size")); RC["papers_800_900"] = A[A["T"] >= 800].groupby("route").SID.nunique()
 RC["papers_Mn"] = A[A.ex.map(lambda d: "Mn" in d)].groupby("route").SID.nunique(); RC["papers_Sb"] = A[A.ex.map(lambda d: "Sb" in d)].groupby("route").SID.nunique()
 RC["papers_Ag_phase"] = A[A.ph_class == "Ag"].groupby("route").SID.nunique(); RC = RC.fillna(0).astype(int)
-CL = ["Cu", "Ag", "M2+", "M3+", "other"]; ELS = sorted({e for f in A.comp for e in fr(f)}); Tv = A["T"].values; rev = (A.src == "review").values
+CL = ["Cu", "Ag", "M2+", "M3+", "other"]; ELS = sorted({e for f in A.comp for e in fr(f)} | ghost_elements(A)); Tv = A["T"].values; rev = (A.src == "review").values
 XE = np.array([[fr(f).get(e, 0) for e in ELS] for f in A.comp]); PH = np.c_[A.ph_frac.values, np.array([(A.ph_class == c).values for c in CL]).T.astype(float)]
 RT = sorted(A.route.unique()); XR = np.array([(A.route == r).values for r in RT]).T.astype(float)
 X3R = np.c_[XE, Tv, rev, PH, XR]; y = A.ZT.values
 mk = lambda s: xgb.XGBRegressor(n_estimators=400, max_depth=4, learning_rate=0.04, subsample=0.8, colsample_bytree=0.8, min_child_weight=2, reg_lambda=2.0, tree_method="hist", n_jobs=-1, random_state=s)
-pid = A.SID.unique(); M = []
+pid = arch(A.SID.unique()); M = []
 for b in range(30):
     bs = np.random.default_rng(300 + b).choice(pid, len(pid), replace=True); w = pd.Series(bs).value_counts()
     idx = np.where(A.SID.isin(w.index).values)[0]; sw = pd.Series(A.SID.values[idx]).map(w).values; M.append(mk(b).fit(X3R[idx], y[idx], sample_weight=sw))

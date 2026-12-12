@@ -9,5 +9,5 @@ sigma > 0 and |S| < 1500 uV/K,4396.0,134,5.0,
 reported ZT within 25% of S2sigmaT/kappa,4100.0,134,296.0,
 0 < ZT < 3.5,4100.0,134,0.0,
 "duplicate records (same paper, sample, temperature) averaged",4100.0,134,0.0,
-"+ peak points from the review (in family, consistent within 25%)",4161.0,194,,61.0
-"corrections (Gd->Ge, ZdS->ZnS), graphene composite removed",4160.0,193,1.0,
+"+ peak points from the review (in family, consistent within 25%)",4159.0,192,,59.0
+"corrections (Gd->Ge, ZdS->ZnS), graphene composite removed",4159.0,192,0.0,

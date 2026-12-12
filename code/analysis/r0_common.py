@@ -27,7 +27,9 @@ def load():
     A = A[A[["S", "sigma", "kappa", "ZT"]].notna().all(1) & (A.sigma > 0) & (A.kappa > 0)].reset_index(drop=True)
     A["logsig"] = np.log10(A.sigma)
     return A
-def elements(A): return sorted({e for f in A.comp for e in fr(f)})
+def elements(A):
+    from r_paper_order import ghost_elements
+    return sorted({e for f in A.comp for e in fr(f)} | ghost_elements(A))
 def X_of(comps, T, rev, ELS):
     rows = []
     for c, t_, r_ in zip(comps, T, rev):
